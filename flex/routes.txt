@@ -1,0 +1,67 @@
+route_id,agency_id,route_short_name,route_long_name,route_type
+1,1,8300,"Mehlmeisel - Kemnath",3
+2,1,8310,"Tir - Mitterteich - Waldsassen",3
+3,1,8301,"Kulmain - Kemnath",3
+4,1,8302,"Wiesau - Erbendorf",3
+5,1,8303,"Erbendorf - Kemnath",3
+6,1,8305,"Neusorg - Marktredwitz",3
+7,1,8306,"Friedenfels - Marktredwitz",3
+8,1,8307,"Erbendorf - Tirschenreuth",3
+9,1,8308,"Mak - Mitterteich - Wiesau",3
+10,1,8309,Pechburnn-Konn-Mitterteich-TIR,3
+11,1,8311,Waldsassen-Mitterteich-Wiesau,3
+12,1,8314,"TIR - Mähring",3
+13,1,8315,"Plößberg - Neualbenreuth",3
+14,1,8316,"Bärnau - Tirschenreuth",3
+15,1,8317,"Plößberg - Tirschenreuth",3
+16,1,8321,"Kemnath - Kirchenlaibach",3
+17,1,8322,"Wiesau - Tirschenreuth",3
+18,1,1234,"Test Linie",3
+19,1,8313,"Neualbenreuth - MAK",3
+20,1,8312,"Tirschenreuth - Neualbenreuth",3
+21,1,8302,"Wiesau - Erbendorf / alte Zeiten",3
+22,1,8308,"Fuchsmühl - Wunsiedel / alte Zeiten",3
+23,1,8312,"Neualbenreuth - Tirschenreuth / alte Zeiten",3
+24,1,8313,"Neualbenreuth - Marktredwitz / alte Zeiten",3
+25,1,8307,"Erbendorf - Tirschenreuth alt",3
+27,1,8317,"Plößberg - Tirschenreuth / alte Zeiten",3
+28,1,8319,"Kemnath Stadtfahrt",3
+29,1,8320,"Tirschenreuth Stadtfahrt",3
+30,1,8318,"Tirschenreuth - Kemnath",3
+31,1,8323,"Tirschenreuth - Waldershof",3
+32,1,8302,"ab 17.12.23",3
+33,1,8311,"Waldsassen-Mitterteich-Wiesau ab 17.12.23",3
+34,1,8313,"Neualbenreuth - MAK ab 17.12",3
+35,1,8315,"Plößberg - Neualbenreuth ab 17.12.23",3
+36,1,8316,"Bärnau - Tirschenreuth ab 17.12.23.",3
+37,1,8322,"Wiesau - Tirschenreuth ab 17.12.23.",3
+38,1,8302,"Wiesau - Erbendorf / ab 5.2.24",3
+39,1,8317,"Plößberg - Tirschenreuth / ab 1.4.",3
+40,1,8305,"Linie B: Neusorg - Marktredwitz",3
+41,1,8306,"Linie B: Friedenfels - Marktredwitz",3
+42,1,8314,"TIR - Mähring ab 16.9.25",3
+43,1,1800,"Mehlmeisel - Kemnath",3
+44,1,1801,"Kulmain - Kemnath",3
+45,1,1802,"Wiesau - Erbendorf",3
+46,1,1803,"Erbendorf - Kemnath",3
+47,1,1805,"Neusorg - Marktredwitz",3
+48,1,1806,"Friedenfels - Marktredwitz",3
+49,1,1807,"Erbendorf - Tirschenreuth",3
+50,1,1808,"Fuchsmühl - Wunsiedel ",3
+51,1,1809,Pechbrunn-Konn-Mitterteich-TIR,3
+52,1,1810,"Tir - Mitterteich - Waldsassen",3
+53,1,1811,Waldsassen-Mitterteich-Wiesau,3
+54,1,1812,"Tirschenreuth - Neualbenreuth",3
+55,1,1813,"Neualbenreuth - MAK",3
+56,1,1814,"TIR - Mähring",3
+57,1,1815,"Plößberg - Neualbenreuth",3
+58,1,1816,"Bärnau - Tirschenreuth",3
+59,1,1817,"Plößberg - Tirschenreuth",3
+60,1,1818,"Tirschenreuth - Kemnath",3
+61,1,1819,"Kemnath Stadtfahrt",3
+62,1,1820,"Tirschenreuth Stadtfahrt",3
+63,1,1821,"Kemnath - Kirchenlaibach",3
+64,1,1822,"Wiesau - Tirschenreuth",3
+65,1,1823,"Tirschenreuth - Waldershof",3
+66,1,1809,"Pechbrunn-Konn-Mitterteich-TIR // WE",3
+67,1,1810,"Tir - Mitterteich - Waldsassen // WE",3

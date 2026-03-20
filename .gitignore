@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.env
+*.venv
+
+# SENSITIVE DATEN (API Keys etc.)
+backend/config.py
+.secrets
+
+# Große OTP Binärdateien & Karten (Wichtig für GitHub Limits)
+*.jar
+*.obj
+*.pbf
+*.pbf.osm
+otp/otp.jar
+otp/graph.obj
+otp/oberpfalz-*.pbf
+
+# Firebase & Next.js
+node_modules/
+.next/
+out/
+.firebase/
+.firebaserc

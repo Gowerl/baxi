@@ -1,0 +1,5006 @@
+{
+    "1": {
+        "name": "Ebnath, Haid",
+        "lat": 49.95817438,
+        "lon": 11.93587102,
+        "zone": 1
+    },
+    "2": {
+        "name": "Ebnath, Ort",
+        "lat": 49.95067666,
+        "lon": 11.94007865,
+        "zone": 1
+    },
+    "3": {
+        "name": "Ebnath, Schwarzenreuther Straße",
+        "lat": 49.95101244,
+        "lon": 11.94422676,
+        "zone": 1
+    },
+    "4": {
+        "name": "Ebnath, Süden",
+        "lat": 49.94862844,
+        "lon": 11.9406766,
+        "zone": 1
+    },
+    "5": {
+        "name": "Grünlas",
+        "lat": 49.96669953,
+        "lon": 11.93434509,
+        "zone": 1
+    },
+    "6": {
+        "name": "Hermannsreuth bei Ebnath",
+        "lat": 49.94353297,
+        "lon": 11.92498672,
+        "zone": 1
+    },
+    "7": {
+        "name": "Selingau",
+        "lat": 49.956140790397,
+        "lon": 11.929929724226,
+        "zone": 1
+    },
+    "8": {
+        "name": "Boxdorf",
+        "lat": 49.86659616,
+        "lon": 12.0570538,
+        "zone": 2
+    },
+    "9": {
+        "name": "Grötschenreuth",
+        "lat": 49.85679339,
+        "lon": 12.02417891,
+        "zone": 2
+    },
+    "10": {
+        "name": "Napfberg",
+        "lat": 49.88673354,
+        "lon": 12.0556458,
+        "zone": 2
+    },
+    "11": {
+        "name": "Pfaben",
+        "lat": 49.87625482,
+        "lon": 12.04276399,
+        "zone": 2
+    },
+    "12": {
+        "name": "Siegritz, Abzw.",
+        "lat": 49.85996414,
+        "lon": 12.07019423,
+        "zone": 2
+    },
+    "13": {
+        "name": "Thann, Abzw.",
+        "lat": 49.85844575,
+        "lon": 12.06536636,
+        "zone": 2
+    },
+    "14": {
+        "name": "Wäldern",
+        "lat": 49.87788908,
+        "lon": 12.05468086,
+        "zone": 2
+    },
+    "15": {
+        "name": "Wetzldorf",
+        "lat": 49.8564033,
+        "lon": 12.05291303,
+        "zone": 2
+    },
+    "16": {
+        "name": "Wetzldorf, Abzw.",
+        "lat": 49.85589857,
+        "lon": 12.09686868,
+        "zone": 2
+    },
+    "17": {
+        "name": "Erbendorf, Friedhof",
+        "lat": 49.84205342,
+        "lon": 12.04591675,
+        "zone": 3
+    },
+    "18": {
+        "name": "Erbendorf, Industriegebiet Schleifmühl",
+        "lat": 49.83239856,
+        "lon": 12.06277613,
+        "zone": 3
+    },
+    "19": {
+        "name": "Erbendorf, Kemnather Straße",
+        "lat": 49.83664712,
+        "lon": 12.03879282,
+        "zone": 3
+    },
+    "20": {
+        "name": "Erbendorf, Kriegerdenkmal",
+        "lat": 49.83758335,
+        "lon": 12.04921596,
+        "zone": 3
+    },
+    "21": {
+        "name": "Erbendorf, Naabbrücke",
+        "lat": 49.835842,
+        "lon": 12.05788265,
+        "zone": 3
+    },
+    "22": {
+        "name": "Erbendorf, Nordbahnhof",
+        "lat": 49.84310621,
+        "lon": 12.04868861,
+        "zone": 3
+    },
+    "23": {
+        "name": "Plärn",
+        "lat": 49.83500286,
+        "lon": 12.07601738,
+        "zone": 3
+    },
+    "24": {
+        "name": "Schadenreuth",
+        "lat": 49.84621336,
+        "lon": 12.01834739,
+        "zone": 3
+    },
+    "25": {
+        "name": "Straßenschacht",
+        "lat": 49.83632527,
+        "lon": 12.02539029,
+        "zone": 3
+    },
+    "26": {
+        "name": "Frodersreuth",
+        "lat": 49.78990848,
+        "lon": 12.07855284,
+        "zone": 4
+    },
+    "27": {
+        "name": "Neuenreuth",
+        "lat": 49.81412398,
+        "lon": 12.06966747,
+        "zone": 4
+    },
+    "28": {
+        "name": "Schafhof",
+        "lat": 49.80683147,
+        "lon": 12.07561859,
+        "zone": 4
+    },
+    "29": {
+        "name": "Steinbach",
+        "lat": 49.81780529,
+        "lon": 12.07972562,
+        "zone": 4
+    },
+    "30": {
+        "name": "Wildenreuth, Abzw.",
+        "lat": 49.79928872,
+        "lon": 12.07101511,
+        "zone": 4
+    },
+    "31": {
+        "name": "Wildenreuth, Ort",
+        "lat": 49.80079903,
+        "lon": 12.0766584,
+        "zone": 4
+    },
+    "32": {
+        "name": "Falkenberg",
+        "lat": 49.85858654,
+        "lon": 12.22498823,
+        "zone": 5
+    },
+    "33": {
+        "name": "Falkenberg, IGZ",
+        "lat": 49.86018407,
+        "lon": 12.22033276,
+        "zone": 5
+    },
+    "34": {
+        "name": "Gumpen, Abzw.",
+        "lat": 49.86434199,
+        "lon": 12.24427358,
+        "zone": 5
+    },
+    "35": {
+        "name": "Pirk",
+        "lat": 49.86402307,
+        "lon": 12.25533119,
+        "zone": 5
+    },
+    "36": {
+        "name": "Seidlersreuth, Abzw",
+        "lat": 49.87630954,
+        "lon": 12.20796642,
+        "zone": 5
+    },
+    "37": {
+        "name": "Thann",
+        "lat": 49.84234913,
+        "lon": 12.24189147,
+        "zone": 5
+    },
+    "38": {
+        "name": "Tannenlohe",
+        "lat": 49.85752505,
+        "lon": 12.17373379,
+        "zone": 6
+    },
+    "39": {
+        "name": "Bärnhöhe",
+        "lat": 49.89090924,
+        "lon": 12.06504092,
+        "zone": 7
+    },
+    "40": {
+        "name": "Frauenreuth",
+        "lat": 49.88998838,
+        "lon": 12.08970512,
+        "zone": 8
+    },
+    "41": {
+        "name": "Friedenfels, Granitwerk",
+        "lat": 49.88108245,
+        "lon": 12.10360671,
+        "zone": 8
+    },
+    "42": {
+        "name": "Friedenfels, Grenzbachstraße",
+        "lat": 49.87685855,
+        "lon": 12.11080604,
+        "zone": 8
+    },
+    "43": {
+        "name": "Friedenfels, Schlossbrauerei",
+        "lat": 49.883358,
+        "lon": 12.10512807,
+        "zone": 8
+    },
+    "44": {
+        "name": "Friedenfels, Siedlung",
+        "lat": 49.8768189,
+        "lon": 12.11036288,
+        "zone": 8
+    },
+    "45": {
+        "name": "Friedenfels, Steinbruckweg",
+        "lat": 49.87863932,
+        "lon": 12.10558891,
+        "zone": 8
+    },
+    "46": {
+        "name": "Friedenfels, Trettmanns",
+        "lat": 49.88541532,
+        "lon": 12.09842177,
+        "zone": 8
+    },
+    "47": {
+        "name": "Köhlerlohe",
+        "lat": 49.89269955,
+        "lon": 12.08539772,
+        "zone": 8
+    },
+    "48": {
+        "name": "Schönfuß",
+        "lat": 49.88092256,
+        "lon": 12.09848285,
+        "zone": 8
+    },
+    "49": {
+        "name": "Voitenthan",
+        "lat": 49.88908314,
+        "lon": 12.12748577,
+        "zone": 8
+    },
+    "50": {
+        "name": "Voitenthan, Aussiedlerhof",
+        "lat": 49.88718817,
+        "lon": 12.11839675,
+        "zone": 8
+    },
+    "51": {
+        "name": "Fuchsmühl, Brunner",
+        "lat": 49.92155628,
+        "lon": 12.14563441,
+        "zone": 9
+    },
+    "52": {
+        "name": "Fuchsmühl, Fürstenhof",
+        "lat": 49.92209651,
+        "lon": 12.15106113,
+        "zone": 9
+    },
+    "53": {
+        "name": "Fuchsmühl, Gütterner Straße",
+        "lat": 49.91543546,
+        "lon": 12.15050024,
+        "zone": 9
+    },
+    "54": {
+        "name": "Fuchsmühl, Jugendheim",
+        "lat": 49.92651996,
+        "lon": 12.14366043,
+        "zone": 9
+    },
+    "55": {
+        "name": "Fuchsmühl, Kirche",
+        "lat": 49.92658855,
+        "lon": 12.14306858,
+        "zone": 9
+    },
+    "56": {
+        "name": "Fuchsmühl, Post",
+        "lat": 49.92247262,
+        "lon": 12.14546361,
+        "zone": 9
+    },
+    "57": {
+        "name": "Fuchsmühl, Schloß",
+        "lat": 49.91834254,
+        "lon": 12.15368999,
+        "zone": 9
+    },
+    "58": {
+        "name": "Fuchsmühl, Sparkasse",
+        "lat": 49.92512587,
+        "lon": 12.14382609,
+        "zone": 9
+    },
+    "59": {
+        "name": "Güttern",
+        "lat": 49.90796123,
+        "lon": 12.14370547,
+        "zone": 9
+    },
+    "60": {
+        "name": "Güttern, Gärtnerei",
+        "lat": 49.89879911,
+        "lon": 12.13597755,
+        "zone": 9
+    },
+    "61": {
+        "name": "Güttern, Mühle",
+        "lat": 49.90254226,
+        "lon": 12.13820097,
+        "zone": 9
+    },
+    "62": {
+        "name": "Herzogöd",
+        "lat": 49.94038536,
+        "lon": 12.1202627,
+        "zone": 10
+    },
+    "63": {
+        "name": "Plattenmühle",
+        "lat": 49.92995238,
+        "lon": 12.13736736,
+        "zone": 10
+    },
+    "64": {
+        "name": "Ahornberg",
+        "lat": 49.92240105,
+        "lon": 11.84530394,
+        "zone": 11
+    },
+    "65": {
+        "name": "Döberein",
+        "lat": 49.92238111,
+        "lon": 11.87916116,
+        "zone": 11
+    },
+    "66": {
+        "name": "Günzlas",
+        "lat": 49.93319948,
+        "lon": 11.8581322,
+        "zone": 11
+    },
+    "67": {
+        "name": "Katzenöd",
+        "lat": 49.92863236,
+        "lon": 11.86403516,
+        "zone": 11
+    },
+    "68": {
+        "name": "Plößberg b. Immenreuth",
+        "lat": 49.919704,
+        "lon": 11.868698,
+        "zone": 11
+    },
+    "69": {
+        "name": "Punreuth",
+        "lat": 49.93253953,
+        "lon": 11.87071105,
+        "zone": 11
+    },
+    "70": {
+        "name": "Immenreuth, Bahnhof",
+        "lat": 49.90916489,
+        "lon": 11.86658571,
+        "zone": 83
+    },
+    "71": {
+        "name": "Immenreuth, Familienferienstätte",
+        "lat": 49.89628548,
+        "lon": 11.86650329,
+        "zone": 12
+    },
+    "72": {
+        "name": "Immenreuth, Feuerwehrhaus",
+        "lat": 49.90469887,
+        "lon": 11.87023386,
+        "zone": 12
+    },
+    "73": {
+        "name": "Immenreuth, Freibad",
+        "lat": 49.89493881,
+        "lon": 11.85560835,
+        "zone": 12
+    },
+    "74": {
+        "name": "Immenreuth, Kulmainer Str.",
+        "lat": 49.90976473537231,
+        "lon": 11.873702023278794,
+        "zone": 12
+    },
+    "75": {
+        "name": "Immenreuth, Rosenstraße",
+        "lat": 49.90790847782812,
+        "lon": 11.856221803179915,
+        "zone": 12
+    },
+    "76": {
+        "name": "Immenreuth, Schule",
+        "lat": 49.90761555,
+        "lon": 11.87201485,
+        "zone": 12
+    },
+    "77": {
+        "name": "Altköslarn",
+        "lat": 49.82648592,
+        "lon": 11.92525295,
+        "zone": 13
+    },
+    "78": {
+        "name": "Reuth b. Kastl",
+        "lat": 49.84521693,
+        "lon": 11.90749362,
+        "zone": 13
+    },
+    "79": {
+        "name": "Troglau",
+        "lat": 49.81289504,
+        "lon": 11.90386723,
+        "zone": 13
+    },
+    "80": {
+        "name": "Kastl, Donatusstr./Rosenstraße",
+        "lat": 49.8290425229988,
+        "lon": 11.903379547499071,
+        "zone": 14
+    },
+    "81": {
+        "name": "Kastl, Hauptstraße",
+        "lat": 49.830771035348505,
+        "lon": 11.896584251065043,
+        "zone": 14
+    },
+    "82": {
+        "name": "Kastl, Kulmstr./Jahnstraße",
+        "lat": 49.8296044,
+        "lon": 11.8925948,
+        "zone": 14
+    },
+    "83": {
+        "name": "Kastl, V.-Weickmann-Str./Jahnstraße",
+        "lat": 49.82848193719863,
+        "lon": 11.89565931244203,
+        "zone": 14
+    },
+    "84": {
+        "name": "Unterbruck",
+        "lat": 49.82270076,
+        "lon": 11.88942741,
+        "zone": 14
+    },
+    "85": {
+        "name": "Weha",
+        "lat": 49.82806194,
+        "lon": 11.87487854,
+        "zone": 14
+    },
+    "86": {
+        "name": "Wolframshof",
+        "lat": 49.83257516,
+        "lon": 11.88661173,
+        "zone": 14
+    },
+    "87": {
+        "name": "Albenreuth",
+        "lat": 49.8337593,
+        "lon": 11.9782395,
+        "zone": 15
+    },
+    "88": {
+        "name": "Atzmannsberg",
+        "lat": 49.84091443,
+        "lon": 11.95650542,
+        "zone": 15
+    },
+    "89": {
+        "name": "Beringersreuth",
+        "lat": 49.86827342,
+        "lon": 11.98682875,
+        "zone": 15
+    },
+    "90": {
+        "name": "Bingarten, Abzw.",
+        "lat": 49.86413023,
+        "lon": 11.99619641,
+        "zone": 15
+    },
+    "91": {
+        "name": "Bingarten, Ort",
+        "lat": 49.86014734,
+        "lon": 11.99896818,
+        "zone": 15
+    },
+    "92": {
+        "name": "Guttenberg, B 22",
+        "lat": 49.85225679,
+        "lon": 11.97837481,
+        "zone": 15
+    },
+    "93": {
+        "name": "Guttenberg, Ort",
+        "lat": 49.84987678,
+        "lon": 11.98123649,
+        "zone": 15
+    },
+    "94": {
+        "name": "Hahneneggatten",
+        "lat": 49.85581212,
+        "lon": 11.97345945,
+        "zone": 15
+    },
+    "95": {
+        "name": "Hopfau",
+        "lat": 49.8627154,
+        "lon": 12.01049405,
+        "zone": 15
+    },
+    "96": {
+        "name": "Rosenbühl bei Kemnath",
+        "lat": 49.86414393,
+        "lon": 12.00128659,
+        "zone": 15
+    },
+    "97": {
+        "name": "Schweißenreuth",
+        "lat": 49.8468471,
+        "lon": 11.969911,
+        "zone": 15
+    },
+    "98": {
+        "name": "Zwergau",
+        "lat": 49.86,
+        "lon": 11.97,
+        "zone": 15
+    },
+    "99": {
+        "name": "Berndorf",
+        "lat": 49.88018655,
+        "lon": 11.87247422,
+        "zone": 16
+    },
+    "100": {
+        "name": "Haunritz",
+        "lat": 49.87747582,
+        "lon": 11.85262452,
+        "zone": 16
+    },
+    "101": {
+        "name": "Kötzersdorf",
+        "lat": 49.87532831387179,
+        "lon": 11.857976285705575,
+        "zone": 16
+    },
+    "102": {
+        "name": "Neuwirtshaus",
+        "lat": 49.8686832,
+        "lon": 11.85383615,
+        "zone": 16
+    },
+    "103": {
+        "name": "Oberbruck",
+        "lat": 49.8857813,
+        "lon": 11.88955122,
+        "zone": 16
+    },
+    "104": {
+        "name": "Eisersdorf",
+        "lat": 49.8780625317888,
+        "lon": 11.9004757995074,
+        "zone": 17
+    },
+    "105": {
+        "name": "Fortschau 2",
+        "lat": 49.8635034961804,
+        "lon": 11.8888271819779,
+        "zone": 17
+    },
+    "106": {
+        "name": "Kemnath, Adalbert-Stifter-Str.",
+        "lat": 49.8694933556489,
+        "lon": 11.8975543603455,
+        "zone": 17
+    },
+    "107": {
+        "name": "Kemnath, Aldi",
+        "lat": 49.8656978977373,
+        "lon": 11.8772762327571,
+        "zone": 17
+    },
+    "108": {
+        "name": "Kemnath, Altes Rathaus",
+        "lat": 49.8699786381319,
+        "lon": 11.8889624627215,
+        "zone": 17
+    },
+    "109": {
+        "name": "Kemnath, Am Eisweiher",
+        "lat": 49.8717320359904,
+        "lon": 11.8863478480475,
+        "zone": 17
+    },
+    "110": {
+        "name": "Kemnath, Amberger Str. Bushaltestelle",
+        "lat": 49.861447032303,
+        "lon": 11.893351776505,
+        "zone": 17
+    },
+    "111": {
+        "name": "Kemnath, Amberger Str./Rosenweg",
+        "lat": 49.8665920471259,
+        "lon": 11.8873955175053,
+        "zone": 17
+    },
+    "112": {
+        "name": "Kemnath, Anzensteinstr. 10",
+        "lat": 49.8631830791288,
+        "lon": 11.893699170351,
+        "zone": 17
+    },
+    "113": {
+        "name": "Kemnath, Anzensteinstr. 27",
+        "lat": 49.8650629499967,
+        "lon": 11.8944975514733,
+        "zone": 17
+    },
+    "114": {
+        "name": "Kemnath, Anzensteinstraße Mitfahrerbank",
+        "lat": 49.8663814636966,
+        "lon": 11.8942622779971,
+        "zone": 17
+    },
+    "115": {
+        "name": "Kemnath, Ärztehaus",
+        "lat": 49.86888167970266,
+        "lon": 11.892424109925829,
+        "zone": 17
+    },
+    "116": {
+        "name": "Kemnath, Bayreuther Straße Mitfahrerbank",
+        "lat": 49.86892889,
+        "lon": 11.88223363,
+        "zone": 17
+    },
+    "117": {
+        "name": "Kemnath, BRK Seniorenheim/Paul-Zeidler-Str. 1",
+        "lat": 49.87435719,
+        "lon": 11.89295964,
+        "zone": 17
+    },
+    "118": {
+        "name": "Kemnath, BRK-Seniorenheim, Paul-Zeidler-Straße",
+        "lat": 49.87435719,
+        "lon": 11.89295964,
+        "zone": 17
+    },
+    "119": {
+        "name": "Kemnath, Bürgermeister-Zetlmeisl-Straße",
+        "lat": 49.8747578800721,
+        "lon": 11.8985560296446,
+        "zone": 17
+    },
+    "120": {
+        "name": "Kemnath, Cammerloher Platz",
+        "lat": 49.8709964046676,
+        "lon": 11.8915574910551,
+        "zone": 17
+    },
+    "121": {
+        "name": "Kemnath, Edeka",
+        "lat": 49.8681521562968,
+        "lon": 11.8803238396284,
+        "zone": 17
+    },
+    "122": {
+        "name": "Kemnath, Eisersdorfer Str. 21",
+        "lat": 49.8715776466681,
+        "lon": 11.8999538695231,
+        "zone": 17
+    },
+    "123": {
+        "name": "Kemnath, Eisersdorfer Str. 25 a",
+        "lat": 49.8735705480791,
+        "lon": 11.9004112853857,
+        "zone": 17
+    },
+    "124": {
+        "name": "Kemnath, Erbendorfer Straße",
+        "lat": 49.8690173,
+        "lon": 11.8931628,
+        "zone": 17
+    },
+    "125": {
+        "name": "Kemnath, Evang. Friedhofskirche",
+        "lat": 49.8713610218644,
+        "lon": 11.8826016125918,
+        "zone": 17
+    },
+    "126": {
+        "name": "Kemnath, Fichtelgebirgsstraße/Armesbergstraße",
+        "lat": 49.8654515182054,
+        "lon": 11.8919176401963,
+        "zone": 17
+    },
+    "127": {
+        "name": "Kemnath, Gartenweg",
+        "lat": 49.8672262872618,
+        "lon": 11.8913410038913,
+        "zone": 17
+    },
+    "128": {
+        "name": "Kemnath, Georg-Horn-Straße Wendehammer",
+        "lat": 49.86642966241,
+        "lon": 11.8908548609561,
+        "zone": 17
+    },
+    "129": {
+        "name": "Kemnath, Goldbergstraße",
+        "lat": 49.8760248465382,
+        "lon": 11.8843751024859,
+        "zone": 17
+    },
+    "130": {
+        "name": "Kemnath, Hallenbad",
+        "lat": 49.8731968013374,
+        "lon": 11.8831575220457,
+        "zone": 17
+    },
+    "131": {
+        "name": "Kemnath, Hegele",
+        "lat": 49.861260719810666,
+        "lon": 11.881036136801129,
+        "zone": 17
+    },
+    "132": {
+        "name": "Kemnath, Hinter dem Kloster",
+        "lat": 49.8758663042925,
+        "lon": 11.893053076436,
+        "zone": 17
+    },
+    "133": {
+        "name": "Kemnath, Hohe Str. 44",
+        "lat": 49.8671474425526,
+        "lon": 11.8939112797479,
+        "zone": 17
+    },
+    "134": {
+        "name": "Kemnath, Hohe Straße Wendehammer",
+        "lat": 49.8686547492761,
+        "lon": 11.9028753152115,
+        "zone": 17
+    },
+    "135": {
+        "name": "Kemnath, Johannes-Tolhopf-Str. 17",
+        "lat": 49.8764432786697,
+        "lon": 11.8893634939651,
+        "zone": 17
+    },
+    "136": {
+        "name": "Kemnath, Johannes-Tolhopf-Straße/Matthias-Widmann-Str.",
+        "lat": 49.8749913070458,
+        "lon": 11.8910361780988,
+        "zone": 17
+    },
+    "137": {
+        "name": "Kemnath, Johann-Hader-Straße",
+        "lat": 49.8776141392159,
+        "lon": 11.8908416787818,
+        "zone": 17
+    },
+    "138": {
+        "name": "Kemnath, Johann-Hader-Straße/Hinter dem Kloster",
+        "lat": 49.8767159569771,
+        "lon": 11.8926546570886,
+        "zone": 17
+    },
+    "139": {
+        "name": "Kemnath, Kard.-Münch-Str./Vehstraße",
+        "lat": 49.86961548033221,
+        "lon": 11.89489040681534,
+        "zone": 17
+    },
+    "140": {
+        "name": "Kemnath, Kardinal-Muench-Straße/Eisersdorfer Straße",
+        "lat": 49.8701245289007,
+        "lon": 11.9002793472827,
+        "zone": 17
+    },
+    "141": {
+        "name": "Kemnath, Krankenhaus",
+        "lat": 49.86739203,
+        "lon": 11.89185168,
+        "zone": 17
+    },
+    "142": {
+        "name": "Kemnath, Kulmstr. 14 a",
+        "lat": 49.8628427107207,
+        "lon": 11.8926743042613,
+        "zone": 17
+    },
+    "143": {
+        "name": "Kemnath, Milchwerk",
+        "lat": 49.86316425,
+        "lon": 11.88998125,
+        "zone": 17
+    },
+    "144": {
+        "name": "Kemnath, Pfarrer-Pilz-Str. 13",
+        "lat": 49.8728979646262,
+        "lon": 11.8976155529641,
+        "zone": 17
+    },
+    "145": {
+        "name": "Kemnath, Pfarrheim",
+        "lat": 49.8716622681988,
+        "lon": 11.8901997731988,
+        "zone": 17
+    },
+    "146": {
+        "name": "Kemnath, Pommernstraße/Königsberger Straße",
+        "lat": 49.8756063057545,
+        "lon": 11.8867856840861,
+        "zone": 17
+    },
+    "147": {
+        "name": "Kemnath, Primianusplatz",
+        "lat": 49.87020264,
+        "lon": 11.8868479,
+        "zone": 17
+    },
+    "148": {
+        "name": "Kemnath, Primianusstraße Wendehammer",
+        "lat": 49.8743889714809,
+        "lon": 11.8887658614219,
+        "zone": 17
+    },
+    "149": {
+        "name": "Kemnath, Raiffeisenlagerhaus",
+        "lat": 49.8684598008364,
+        "lon": 11.8848006460688,
+        "zone": 17
+    },
+    "150": {
+        "name": "Kemnath, Realschule",
+        "lat": 49.87426368,
+        "lon": 11.88375646,
+        "zone": 17
+    },
+    "151": {
+        "name": "Kemnath, Realschule Turnhalle",
+        "lat": 49.8734124279533,
+        "lon": 11.8871422688758,
+        "zone": 17
+    },
+    "152": {
+        "name": "Kemnath, REWE",
+        "lat": 49.867727273884,
+        "lon": 11.8769023656717,
+        "zone": 17
+    },
+    "153": {
+        "name": "Kemnath, Rohrwiesen/Studio 9",
+        "lat": 49.8644484707587,
+        "lon": 11.883681432913,
+        "zone": 17
+    },
+    "154": {
+        "name": "Kemnath, Röntgenstr. 9",
+        "lat": 49.8676003996255,
+        "lon": 11.8803681089227,
+        "zone": 17
+    },
+    "155": {
+        "name": "Kemnath, Rosenweg 15",
+        "lat": 49.8669345639233,
+        "lon": 11.889825857257,
+        "zone": 17
+    },
+    "156": {
+        "name": "Kemnath, Schloßbergstr. 2 a",
+        "lat": 49.8642661670497,
+        "lon": 11.8919001213548,
+        "zone": 17
+    },
+    "157": {
+        "name": "Kemnath, Schule Sportplatz",
+        "lat": 49.8742366716551,
+        "lon": 11.8841512967486,
+        "zone": 17
+    },
+    "158": {
+        "name": "Kemnath, Sebastiansäule Stadtplatz",
+        "lat": 49.8706095522958,
+        "lon": 11.8888321244498,
+        "zone": 17
+    },
+    "159": {
+        "name": "Kemnath, Seniorenheim SeniVita",
+        "lat": 49.8736660436087,
+        "lon": 11.8931564884918,
+        "zone": 17
+    },
+    "160": {
+        "name": "Kemnath, Siemens Parkplatz",
+        "lat": 49.8655355,
+        "lon": 11.8783269,
+        "zone": 17
+    },
+    "161": {
+        "name": "Kemnath, Siemens Pforte",
+        "lat": 49.86609557341605,
+        "lon": 11.878404332757553,
+        "zone": 17
+    },
+    "162": {
+        "name": "Kemnath, Sigmund-Ehrnthaller-Str. 13",
+        "lat": 49.8735871834189,
+        "lon": 11.8985173583217,
+        "zone": 17
+    },
+    "163": {
+        "name": "Kemnath, Vehstr. 22",
+        "lat": 49.8708054716519,
+        "lon": 11.8985496417067,
+        "zone": 17
+    },
+    "164": {
+        "name": "Kemnath, Werksverkauf Ponnath",
+        "lat": 49.8678161160682,
+        "lon": 11.8787544598635,
+        "zone": 17
+    },
+    "165": {
+        "name": "Kemnath, Werner-v.-Siemens-Str./Erbendorfer Straße",
+        "lat": 49.8677490581853,
+        "lon": 11.893563944586,
+        "zone": 17
+    },
+    "166": {
+        "name": "Kemnath, Werner-von-Siemens-Straße Mitfahrerbank",
+        "lat": 49.8689619498173,
+        "lon": 11.9001535810351,
+        "zone": 17
+    },
+    "167": {
+        "name": "Kemnath, Werner-von-Siemens-Straße/J.-v.-Eichendorff-Str.",
+        "lat": 49.8682020885689,
+        "lon": 11.8966459807238,
+        "zone": 17
+    },
+    "168": {
+        "name": "Kemnath, Wunsiedler Straße",
+        "lat": 49.87252158,
+        "lon": 11.89093915,
+        "zone": 17
+    },
+    "169": {
+        "name": "Kemnath, Wunsiedler Straße Abzw. Eisersdorf",
+        "lat": 49.87757730721381,
+        "lon": 11.887676556483452,
+        "zone": 17
+    },
+    "170": {
+        "name": "Kemnath, Wunsiedler Straße Mitfahrerbank",
+        "lat": 49.8743382446492,
+        "lon": 11.8894543861819,
+        "zone": 17
+    },
+    "171": {
+        "name": "Kemnath, Wunsiedler Straße/Pommernstraße",
+        "lat": 49.8758726301556,
+        "lon": 11.8885959390638,
+        "zone": 17
+    },
+    "172": {
+        "name": "Kuchenreuth 12",
+        "lat": 49.8609882214915,
+        "lon": 11.897904571315,
+        "zone": 17
+    },
+    "173": {
+        "name": "Oberndorf",
+        "lat": 49.86497566847477,
+        "lon": 11.866808747642532,
+        "zone": 17
+    },
+    "174": {
+        "name": "Godas",
+        "lat": 49.88166983,
+        "lon": 11.95382618,
+        "zone": 18
+    },
+    "175": {
+        "name": "Köglitz",
+        "lat": 49.85226465,
+        "lon": 11.93004691,
+        "zone": 18
+    },
+    "176": {
+        "name": "Neusteinreuth",
+        "lat": 49.87722294,
+        "lon": 11.93557625,
+        "zone": 18
+    },
+    "177": {
+        "name": "Pinzenhof",
+        "lat": 49.851071666516624,
+        "lon": 11.94296006665651,
+        "zone": 18
+    },
+    "178": {
+        "name": "Schönreuth",
+        "lat": 49.86499046,
+        "lon": 11.93300535,
+        "zone": 18
+    },
+    "179": {
+        "name": "Waldeck, Godaser Straße",
+        "lat": 49.86754006931181,
+        "lon": 11.950921521565244,
+        "zone": 18
+    },
+    "180": {
+        "name": "Waldeck, Hollerhöfe",
+        "lat": 49.8641218,
+        "lon": 11.9524106,
+        "zone": 18
+    },
+    "181": {
+        "name": "Waldeck, Oberer Markt",
+        "lat": 49.86233321,
+        "lon": 11.95258547,
+        "zone": 18
+    },
+    "182": {
+        "name": "Waldeck, Schule",
+        "lat": 49.86489888573383,
+        "lon": 11.951581425933837,
+        "zone": 18
+    },
+    "183": {
+        "name": "Waldeck, Unterer Markt",
+        "lat": 49.865009857854,
+        "lon": 11.951749982556,
+        "zone": 18
+    },
+    "184": {
+        "name": "Höflas",
+        "lat": 49.85409114,
+        "lon": 11.86734529,
+        "zone": 19
+    },
+    "185": {
+        "name": "Kaibitz",
+        "lat": 49.84401039,
+        "lon": 11.88374935,
+        "zone": 19
+    },
+    "186": {
+        "name": "Kemnath-Neustadt, Bahnhof",
+        "lat": 49.8441919,
+        "lon": 11.86227226,
+        "zone": 84
+    },
+    "187": {
+        "name": "Kemnath-Neustadt, Bahnhof Abzw.",
+        "lat": 49.84625804,
+        "lon": 11.85980338,
+        "zone": 98
+    },
+    "188": {
+        "name": "Löschwitz, Bushaltestelle",
+        "lat": 49.8450065,
+        "lon": 11.88971765,
+        "zone": 95
+    },
+    "189": {
+        "name": "Löschwitz, Feuerwehrhaus",
+        "lat": 49.8448287,
+        "lon": 11.8928729,
+        "zone": 95
+    },
+    "190": {
+        "name": "Fockenfeld",
+        "lat": 49.9988484,
+        "lon": 12.23997286,
+        "zone": 20
+    },
+    "191": {
+        "name": "Grün",
+        "lat": 50.02642303,
+        "lon": 12.23479283,
+        "zone": 20
+    },
+    "192": {
+        "name": "Höflas, Abzw.",
+        "lat": 50.02161138,
+        "lon": 12.20873826,
+        "zone": 20
+    },
+    "193": {
+        "name": "Konnersreuth, Gesteiner Straße",
+        "lat": 50.00575098,
+        "lon": 12.2220763,
+        "zone": 20
+    },
+    "194": {
+        "name": "Konnersreuth, Pfarrer-Naber-Platz",
+        "lat": 50.01213124,
+        "lon": 12.22500007,
+        "zone": 20
+    },
+    "195": {
+        "name": "Konnersreuth, Theresianum",
+        "lat": 50.01280934,
+        "lon": 12.220854,
+        "zone": 20
+    },
+    "196": {
+        "name": "Konnersreuth, Volksschule",
+        "lat": 50.01200779,
+        "lon": 12.22353249,
+        "zone": 20
+    },
+    "197": {
+        "name": "Konnersreuth, Waldsassener Straße",
+        "lat": 50.00958097,
+        "lon": 12.23552611,
+        "zone": 20
+    },
+    "198": {
+        "name": "Neudorf",
+        "lat": 50.00766723,
+        "lon": 12.24975709,
+        "zone": 20
+    },
+    "199": {
+        "name": "Bayerischhof",
+        "lat": 49.86607932,
+        "lon": 12.08708634,
+        "zone": 21
+    },
+    "200": {
+        "name": "Grenzbachbrücke",
+        "lat": 49.86285736,
+        "lon": 12.09095428,
+        "zone": 21
+    },
+    "201": {
+        "name": "Kühlenmorgen",
+        "lat": 49.86207893,
+        "lon": 12.09384413,
+        "zone": 21
+    },
+    "202": {
+        "name": "Schmierofen",
+        "lat": 49.86846397,
+        "lon": 12.09737965,
+        "zone": 21
+    },
+    "203": {
+        "name": "Thumsenreuth, Feuerwehrhaus",
+        "lat": 49.85429365,
+        "lon": 12.1077522,
+        "zone": 21
+    },
+    "204": {
+        "name": "Thumsenreuth, Ort",
+        "lat": 49.85418399,
+        "lon": 12.10580321,
+        "zone": 21
+    },
+    "205": {
+        "name": "Wachterhof",
+        "lat": 49.85556157,
+        "lon": 12.09038477,
+        "zone": 21
+    },
+    "206": {
+        "name": "Waffenhammer",
+        "lat": 49.86038642,
+        "lon": 12.09757358,
+        "zone": 21
+    },
+    "207": {
+        "name": "Burggrub/Krummennaab, Abzw.",
+        "lat": 49.82285209,
+        "lon": 12.08717077,
+        "zone": 22
+    },
+    "208": {
+        "name": "Krummennaab, Kirche",
+        "lat": 49.83269458,
+        "lon": 12.10319483,
+        "zone": 22
+    },
+    "209": {
+        "name": "Krummennaab, Schuh Höllerer",
+        "lat": 49.83192103,
+        "lon": 12.10101285,
+        "zone": 22
+    },
+    "210": {
+        "name": "Lehen bei Krummennaab",
+        "lat": 49.83019196,
+        "lon": 12.1159482,
+        "zone": 22
+    },
+    "211": {
+        "name": "Scheibe bei Erbendorf",
+        "lat": 49.83806596,
+        "lon": 12.11304958,
+        "zone": 22
+    },
+    "212": {
+        "name": "Trautenberg",
+        "lat": 49.82635789,
+        "lon": 12.11456062,
+        "zone": 22
+    },
+    "213": {
+        "name": "Sassenhof",
+        "lat": 49.82947077,
+        "lon": 12.06845411,
+        "zone": 23
+    },
+    "214": {
+        "name": "Aign",
+        "lat": 49.9064814,
+        "lon": 11.90348408,
+        "zone": 24
+    },
+    "215": {
+        "name": "Altensteinreuth",
+        "lat": 49.89065822,
+        "lon": 11.9287747,
+        "zone": 24
+    },
+    "216": {
+        "name": "Oberwappenöst, Abzw.",
+        "lat": 49.90665395,
+        "lon": 11.93806951,
+        "zone": 24
+    },
+    "217": {
+        "name": "Rothenhof",
+        "lat": 49.90086315,
+        "lon": 11.93723325,
+        "zone": 24
+    },
+    "218": {
+        "name": "Unterwappenöst",
+        "lat": 49.90916474,
+        "lon": 11.92569173,
+        "zone": 24
+    },
+    "219": {
+        "name": "Witzlasreuth",
+        "lat": 49.92709391,
+        "lon": 11.9291688,
+        "zone": 24
+    },
+    "220": {
+        "name": "Wunschenberg",
+        "lat": 49.90116062,
+        "lon": 11.9529805,
+        "zone": 24
+    },
+    "221": {
+        "name": "Zinst",
+        "lat": 49.89801464,
+        "lon": 11.92521562,
+        "zone": 24
+    },
+    "222": {
+        "name": "Babilon",
+        "lat": 49.93049107,
+        "lon": 11.88625803,
+        "zone": 25
+    },
+    "223": {
+        "name": "Babilon, Abzw. Ölbrunn",
+        "lat": 49.92935496,
+        "lon": 11.88812793,
+        "zone": 25
+    },
+    "224": {
+        "name": "Lenau",
+        "lat": 49.91554371,
+        "lon": 11.89187753,
+        "zone": 25
+    },
+    "225": {
+        "name": "Ölbrunn",
+        "lat": 49.93799966,
+        "lon": 11.88523236,
+        "zone": 25
+    },
+    "226": {
+        "name": "\r\r\nMartin-Hassmann-Straße\r\r\n",
+        "lat": 49.89431642839119,
+        "lon": 11.904169334918215,
+        "zone": 26
+    },
+    "227": {
+        "name": "Kulmain, Kemnather Straße",
+        "lat": 49.89181359,
+        "lon": 11.89864849,
+        "zone": 26
+    },
+    "228": {
+        "name": "Kulmain, Lerchenweg",
+        "lat": 49.89721363322233,
+        "lon": 11.900728491540512,
+        "zone": 26
+    },
+    "229": {
+        "name": "Kulmain, Schroll",
+        "lat": 49.89646316,
+        "lon": 11.89679286,
+        "zone": 26
+    },
+    "230": {
+        "name": "Ziegelhütte bei Kulmain",
+        "lat": 49.9036921,
+        "lon": 11.88183983,
+        "zone": 26
+    },
+    "231": {
+        "name": "Kirchenlaibach, Bahnhof",
+        "lat": 49.87037658,
+        "lon": 11.77653237,
+        "zone": 27
+    },
+    "232": {
+        "name": "Mehlmeisel, Hauptstraße",
+        "lat": 49.976018008697,
+        "lon": 11.855492555511,
+        "zone": 28
+    },
+    "233": {
+        "name": "Unterlind, Abzw. Waidhaus",
+        "lat": 49.9749269,
+        "lon": 11.86974498,
+        "zone": 28
+    },
+    "234": {
+        "name": "Unterlind, Bahnhof",
+        "lat": 49.9730254,
+        "lon": 11.87440014,
+        "zone": 28
+    },
+    "235": {
+        "name": "Marktredwitz, Bahnhof",
+        "lat": 50.00424584,
+        "lon": 12.08319236,
+        "zone": 29
+    },
+    "236": {
+        "name": "Marktredwitz, Klinikum",
+        "lat": 50.00149173,
+        "lon": 12.06873463,
+        "zone": 29
+    },
+    "237": {
+        "name": "Marktredwitz, Neues Rathaus/KEC",
+        "lat": 50.00118696,
+        "lon": 12.0884227,
+        "zone": 29
+    },
+    "238": {
+        "name": "Marktredwitz, Schulzentrum",
+        "lat": 50.00677941,
+        "lon": 12.09046887,
+        "zone": 29
+    },
+    "239": {
+        "name": "Marktredwitz, Waldershofer Straße",
+        "lat": 49.99994689,
+        "lon": 12.08062642,
+        "zone": 29
+    },
+    "241": {
+        "name": "Seußen, Abzw.",
+        "lat": 50.03029313,
+        "lon": 12.20196418,
+        "zone": 30
+    },
+    "242": {
+        "name": "Dobrigau, Abwz.",
+        "lat": 49.93688212,
+        "lon": 12.29090091,
+        "zone": 31
+    },
+    "243": {
+        "name": "Großensees",
+        "lat": 49.92930018,
+        "lon": 12.31001912,
+        "zone": 31
+    },
+    "244": {
+        "name": "Münchsgrün",
+        "lat": 49.91970913,
+        "lon": 12.2772853,
+        "zone": 31
+    },
+    "245": {
+        "name": "Themenreuth",
+        "lat": 49.92706728,
+        "lon": 12.28049518,
+        "zone": 31
+    },
+    "246": {
+        "name": "Themenreuth, Ortsmitte",
+        "lat": 49.9301993,
+        "lon": 12.2789055,
+        "zone": 31
+    },
+    "247": {
+        "name": "Forkatshof, Abzw.",
+        "lat": 49.9739069,
+        "lon": 12.27401684,
+        "zone": 32
+    },
+    "248": {
+        "name": "Hofteich, Abzw.",
+        "lat": 49.96818372,
+        "lon": 12.26084082,
+        "zone": 32
+    },
+    "249": {
+        "name": "Hofteich, Ort",
+        "lat": 49.967113,
+        "lon": 12.268388,
+        "zone": 32
+    },
+    "250": {
+        "name": "Königshütte",
+        "lat": 49.96620585,
+        "lon": 12.28572799,
+        "zone": 32
+    },
+    "251": {
+        "name": "Leonberg, Abzw.",
+        "lat": 49.94608326,
+        "lon": 12.28795195,
+        "zone": 33
+    },
+    "252": {
+        "name": "Leonberg, Feuerwehrhaus",
+        "lat": 49.9469372,
+        "lon": 12.2854632,
+        "zone": 33
+    },
+    "253": {
+        "name": "Pfaffenreuth",
+        "lat": 49.96812527,
+        "lon": 12.32633674,
+        "zone": 33
+    },
+    "254": {
+        "name": "Pfaffenreuth, Abzw.",
+        "lat": 49.96605166,
+        "lon": 12.32272573,
+        "zone": 33
+    },
+    "255": {
+        "name": "Zirkenreuth",
+        "lat": 49.95346692,
+        "lon": 12.30856291,
+        "zone": 33
+    },
+    "256": {
+        "name": "Asch",
+        "lat": 49.85940653,
+        "lon": 12.47233077,
+        "zone": 34
+    },
+    "257": {
+        "name": "Griesbach",
+        "lat": 49.86934797,
+        "lon": 12.47960023,
+        "zone": 34
+    },
+    "258": {
+        "name": "Griesbach, Jugendheim",
+        "lat": 49.867667249089,
+        "lon": 12.481463913169,
+        "zone": 34
+    },
+    "259": {
+        "name": "Laub ",
+        "lat": 49.87035207,
+        "lon": 12.45406991,
+        "zone": 34
+    },
+    "260": {
+        "name": "Laub, Abzw.",
+        "lat": 49.87749723,
+        "lon": 12.4605824,
+        "zone": 34
+    },
+    "261": {
+        "name": "Lauterbach",
+        "lat": 49.87901427,
+        "lon": 12.45111667,
+        "zone": 34
+    },
+    "262": {
+        "name": "Redenbach",
+        "lat": 49.88583432,
+        "lon": 12.48570474,
+        "zone": 34
+    },
+    "263": {
+        "name": "Mähring, Bingerstraße/Rosenmühlstraße",
+        "lat": 49.90885094,
+        "lon": 12.5282758,
+        "zone": 35
+    },
+    "264": {
+        "name": "Ebersberg",
+        "lat": 49.89946613,
+        "lon": 12.50753337,
+        "zone": 35
+    },
+    "265": {
+        "name": "Mähring, Brücke",
+        "lat": 49.90760651,
+        "lon": 12.52785474,
+        "zone": 35
+    },
+    "266": {
+        "name": "Mähring, Post",
+        "lat": 49.90885094,
+        "lon": 12.5282758,
+        "zone": 35
+    },
+    "267": {
+        "name": "Mähring, Treppenstein",
+        "lat": 49.892426055356864,
+        "lon": 12.538417018385308,
+        "zone": 35
+    },
+    "268": {
+        "name": "Dippersreuth",
+        "lat": 49.87342137,
+        "lon": 12.41519046,
+        "zone": 36
+    },
+    "269": {
+        "name": "Frauenreuth, Abzw.",
+        "lat": 49.89143934,
+        "lon": 12.3984729,
+        "zone": 36
+    },
+    "270": {
+        "name": "Großkonreuth",
+        "lat": 49.88802165,
+        "lon": 12.4301614,
+        "zone": 37
+    },
+    "271": {
+        "name": "Großkonreuth, Siedlung",
+        "lat": 49.88815279603335,
+        "lon": 12.430053317721574,
+        "zone": 37
+    },
+    "272": {
+        "name": "Hiltershof",
+        "lat": 49.89503578,
+        "lon": 12.45527721,
+        "zone": 37
+    },
+    "273": {
+        "name": "Poppenreuth",
+        "lat": 49.89991488,
+        "lon": 12.46722838,
+        "zone": 37
+    },
+    "274": {
+        "name": "Großbüchlberg",
+        "lat": 49.97274736,
+        "lon": 12.22186375,
+        "zone": 38
+    },
+    "275": {
+        "name": "Kleinbüchlberg",
+        "lat": 49.95860168,
+        "lon": 12.21677753,
+        "zone": 38
+    },
+    "276": {
+        "name": "Kleinbüchlberg, Abzw.",
+        "lat": 49.96259598,
+        "lon": 12.2300413,
+        "zone": 38
+    },
+    "277": {
+        "name": "Großensterz, Abwz.",
+        "lat": 49.93646247,
+        "lon": 12.26595585,
+        "zone": 39
+    },
+    "278": {
+        "name": "Kleinsterz",
+        "lat": 49.93061082,
+        "lon": 12.23835483,
+        "zone": 39
+    },
+    "279": {
+        "name": "Kleinsterz, Abzw.",
+        "lat": 49.92996569,
+        "lon": 12.23146822,
+        "zone": 39
+    },
+    "280": {
+        "name": "Mitterteich Unterer Markt",
+        "lat": 49.95036529,
+        "lon": 12.24262091,
+        "zone": 39
+    },
+    "281": {
+        "name": "Mitterteich, Abzw. Martinsklause",
+        "lat": 49.94834471,
+        "lon": 12.24934097,
+        "zone": 39
+    },
+    "282": {
+        "name": "Mitterteich, Eissporthalle/Freibad",
+        "lat": 49.95057824,
+        "lon": 12.22471228,
+        "zone": 39
+    },
+    "283": {
+        "name": "Mitterteich, Großbüchlberger Straße",
+        "lat": 49.95480057,
+        "lon": 12.23513584,
+        "zone": 39
+    },
+    "284": {
+        "name": "Mitterteich, Metzgerei Amft",
+        "lat": 49.94650725,
+        "lon": 12.23775081,
+        "zone": 39
+    },
+    "285": {
+        "name": "Mitterteich, Oberer Markt",
+        "lat": 49.952467,
+        "lon": 12.24558351,
+        "zone": 39
+    },
+    "286": {
+        "name": "Mitterteich, Stiftlandreha Haas",
+        "lat": 49.9483964,
+        "lon": 12.25646327,
+        "zone": 39
+    },
+    "287": {
+        "name": "Mitterteich, Unterer Markt",
+        "lat": 49.95036529,
+        "lon": 12.24262091,
+        "zone": 39
+    },
+    "288": {
+        "name": "Oberteich",
+        "lat": 49.94275227,
+        "lon": 12.20936343,
+        "zone": 39
+    },
+    "289": {
+        "name": "Mitterteich, Porzelliner Str. 25",
+        "lat": 49.946697,
+        "lon": 12.2510415,
+        "zone": 39
+    },
+    "290": {
+        "name": "Neupleußen",
+        "lat": 49.97716961,
+        "lon": 12.27061086,
+        "zone": 40
+    },
+    "291": {
+        "name": "Neupleußen, Ort",
+        "lat": 49.98472204,
+        "lon": 12.26196157,
+        "zone": 40
+    },
+    "292": {
+        "name": "Pechofen",
+        "lat": 49.9624416,
+        "lon": 12.24918967,
+        "zone": 40
+    },
+    "293": {
+        "name": "Pechofen, Abzw.",
+        "lat": 49.96030828,
+        "lon": 12.25302969,
+        "zone": 40
+    },
+    "294": {
+        "name": "Pechofen, Abzw. ",
+        "lat": 49.96030828,
+        "lon": 12.25302969,
+        "zone": 40
+    },
+    "295": {
+        "name": "Altmugl",
+        "lat": 49.95439706,
+        "lon": 12.46358107,
+        "zone": 41
+    },
+    "296": {
+        "name": "Muglmühle",
+        "lat": 49.9475441,
+        "lon": 12.45670303,
+        "zone": 41
+    },
+    "297": {
+        "name": "Buchgut",
+        "lat": 49.965787649241776,
+        "lon": 12.444976778617455,
+        "zone": 42
+    },
+    "298": {
+        "name": "Ernestgrün",
+        "lat": 49.966135548102,
+        "lon": 12.43883667896,
+        "zone": 42
+    },
+    "299": {
+        "name": "Ernestgrün, Schlosshotel",
+        "lat": 49.9700908213787,
+        "lon": 12.440217288360586,
+        "zone": 42
+    },
+    "300": {
+        "name": "Habertsmühle",
+        "lat": 49.97713801,
+        "lon": 12.43152276,
+        "zone": 42
+    },
+    "301": {
+        "name": "Neualbenreuth, Gäste-Info",
+        "lat": 49.97911435757537,
+        "lon": 12.441911336176291,
+        "zone": 42
+    },
+    "302": {
+        "name": "Neualbenreuth, Grenzlandturm",
+        "lat": 49.9813528,
+        "lon": 12.4612525,
+        "zone": 42
+    },
+    "303": {
+        "name": "Neualbenreuth, Kirchberg",
+        "lat": 49.980238003326,
+        "lon": 12.437730250262,
+        "zone": 42
+    },
+    "304": {
+        "name": "Neualbenreuth, Raiffeisenstraße",
+        "lat": 49.978999719137,
+        "lon": 12.444472607083,
+        "zone": 42
+    },
+    "305": {
+        "name": "Bad Neualbenreuth, Turmstr. 55",
+        "lat": 49.981916507329,
+        "lon": 12.44905665893,
+        "zone": 42
+    },
+    "306": {
+        "name": "Ottengrün",
+        "lat": 49.96361736,
+        "lon": 12.42383269,
+        "zone": 42
+    },
+    "307": {
+        "name": "Ottengrün, Kleine Kappl",
+        "lat": 49.97002,
+        "lon": 12.4270498,
+        "zone": 42
+    },
+    "308": {
+        "name": "Platzermühle",
+        "lat": 49.9702204,
+        "lon": 12.44399879,
+        "zone": 42
+    },
+    "309": {
+        "name": "Rennermühle",
+        "lat": 49.97646718,
+        "lon": 12.43607797,
+        "zone": 42
+    },
+    "310": {
+        "name": "Rothmühle bei Neualbenreuth",
+        "lat": 49.97057061,
+        "lon": 12.43949896,
+        "zone": 42
+    },
+    "311": {
+        "name": "Egglasgrün",
+        "lat": 49.95427499,
+        "lon": 12.3710277,
+        "zone": 43
+    },
+    "312": {
+        "name": "Egglasgrün, Abzw",
+        "lat": 49.95423438,
+        "lon": 12.37073816,
+        "zone": 43
+    },
+    "313": {
+        "name": "Kleine Kappl",
+        "lat": 49.96997439,
+        "lon": 12.42750836,
+        "zone": 43
+    },
+    "314": {
+        "name": "Motzersreuth ",
+        "lat": 49.967484065214,
+        "lon": 12.388586419525,
+        "zone": 43
+    },
+    "315": {
+        "name": "Motzersreuth, Abzw.",
+        "lat": 49.8959143,
+        "lon": 12.14850764,
+        "zone": 43
+    },
+    "316": {
+        "name": "Panzen",
+        "lat": 49.972729039419,
+        "lon": 12.380810559578,
+        "zone": 43
+    },
+    "317": {
+        "name": "Pointmühle",
+        "lat": 49.97511437,
+        "lon": 12.41851505,
+        "zone": 43
+    },
+    "318": {
+        "name": "Poxdorf",
+        "lat": 49.977937,
+        "lon": 12.37889878,
+        "zone": 43
+    },
+    "319": {
+        "name": "Schachten",
+        "lat": 49.97504818,
+        "lon": 12.40862505,
+        "zone": 43
+    },
+    "320": {
+        "name": "Troglauermühle",
+        "lat": 49.97799325,
+        "lon": 12.41645064,
+        "zone": 43
+    },
+    "321": {
+        "name": "Wernersreuth bei Neualbenreuth",
+        "lat": 49.96505734,
+        "lon": 12.37232769,
+        "zone": 43
+    },
+    "322": {
+        "name": "Hardeck",
+        "lat": 49.98620748,
+        "lon": 12.41780182,
+        "zone": 44
+    },
+    "323": {
+        "name": "Maiersreuth",
+        "lat": 49.98855467,
+        "lon": 12.40886381,
+        "zone": 44
+    },
+    "324": {
+        "name": "Neualbenreuth, Sibyllenbad",
+        "lat": 49.98077023,
+        "lon": 12.42257551,
+        "zone": 97
+    },
+    "325": {
+        "name": "Neusorg, Bahnhof",
+        "lat": 49.9341232,
+        "lon": 11.97143307,
+        "zone": 93
+    },
+    "326": {
+        "name": "Neusorg, Hauptstraße",
+        "lat": 49.93512303,
+        "lon": 11.96934511,
+        "zone": 45
+    },
+    "327": {
+        "name": "Neusorg, Luisenburgstraße",
+        "lat": 49.93767935,
+        "lon": 11.9661398,
+        "zone": 45
+    },
+    "328": {
+        "name": "Neusorg, Raiffeisenbank",
+        "lat": 49.93444178,
+        "lon": 11.9717023,
+        "zone": 45
+    },
+    "329": {
+        "name": "Neusorg, Senioren Service Haus",
+        "lat": 49.9360451,
+        "lon": 11.9735926,
+        "zone": 45
+    },
+    "330": {
+        "name": "Neusorg, Talstraße",
+        "lat": 49.93507524,
+        "lon": 11.97982874,
+        "zone": 45
+    },
+    "331": {
+        "name": "Neusorg, Weihermühle",
+        "lat": 49.9212237649947,
+        "lon": 11.97169143121337,
+        "zone": 45
+    },
+    "332": {
+        "name": "Riglasreuth, Abzw.",
+        "lat": 49.92090622,
+        "lon": 11.96897588,
+        "zone": 45
+    },
+    "333": {
+        "name": "Stöcken, Abzw.",
+        "lat": 49.92746615,
+        "lon": 11.98380314,
+        "zone": 45
+    },
+    "334": {
+        "name": "Schwarzenreuth",
+        "lat": 49.95489368,
+        "lon": 11.95911828,
+        "zone": 46
+    },
+    "335": {
+        "name": "Pechbrunn, Hauptstraße",
+        "lat": 49.969793565675,
+        "lon": 12.166888529114,
+        "zone": 47
+    },
+    "336": {
+        "name": "Groschlattengrün, Ortsmitte",
+        "lat": 49.974248439958,
+        "lon": 12.149519147246,
+        "zone": 48
+    },
+    "337": {
+        "name": "Groschlattengrün, Schlößl",
+        "lat": 49.96998928,
+        "lon": 12.14328684,
+        "zone": 48
+    },
+    "338": {
+        "name": "Albernhof",
+        "lat": 49.79107029,
+        "lon": 12.26958812,
+        "zone": 49
+    },
+    "339": {
+        "name": "Geißenreuth",
+        "lat": 49.79426371,
+        "lon": 12.24152465,
+        "zone": 49
+    },
+    "340": {
+        "name": "Schirnbrunn",
+        "lat": 49.78234857,
+        "lon": 12.26345144,
+        "zone": 49
+    },
+    "341": {
+        "name": "Streißenreuth",
+        "lat": 49.79921135,
+        "lon": 12.24496555,
+        "zone": 49
+    },
+    "342": {
+        "name": "Wildenau",
+        "lat": 49.7722176,
+        "lon": 12.26508544,
+        "zone": 49
+    },
+    "343": {
+        "name": "Wurmsgefäll",
+        "lat": 49.78514901,
+        "lon": 12.24835393,
+        "zone": 49
+    },
+    "344": {
+        "name": "Aussiedlerhof Kraus",
+        "lat": 49.80427884,
+        "lon": 12.26686394,
+        "zone": 50
+    },
+    "345": {
+        "name": "Aussiedlerhof Mark",
+        "lat": 49.82912405,
+        "lon": 12.29703774,
+        "zone": 50
+    },
+    "346": {
+        "name": "Beidl",
+        "lat": 49.80399286,
+        "lon": 12.26534812,
+        "zone": 50
+    },
+    "347": {
+        "name": "Beidl, Kirche",
+        "lat": 49.80601484,
+        "lon": 12.26332387,
+        "zone": 50
+    },
+    "348": {
+        "name": "Beidl, Leonhardistraße",
+        "lat": 49.80668693,
+        "lon": 12.26366729,
+        "zone": 50
+    },
+    "349": {
+        "name": "Konnersreuth bei Plößberg",
+        "lat": 49.80034077,
+        "lon": 12.31392292,
+        "zone": 50
+    },
+    "350": {
+        "name": "Leichau",
+        "lat": 49.81998097,
+        "lon": 12.27059411,
+        "zone": 50
+    },
+    "351": {
+        "name": "Leichau, Abzw.",
+        "lat": 49.82185017,
+        "lon": 12.27002954,
+        "zone": 50
+    },
+    "352": {
+        "name": "Schönficht",
+        "lat": 49.81713037,
+        "lon": 12.25283382,
+        "zone": 50
+    },
+    "353": {
+        "name": "Aussiedlerhof Schmid",
+        "lat": 49.80698393,
+        "lon": 12.22688845,
+        "zone": 51
+    },
+    "354": {
+        "name": "Aussiedlerhof Ziegler",
+        "lat": 49.82124524,
+        "lon": 12.31298008,
+        "zone": 51
+    },
+    "355": {
+        "name": "Dreihöf",
+        "lat": 49.78111157,
+        "lon": 12.31658947,
+        "zone": 51
+    },
+    "356": {
+        "name": "Geisleithen",
+        "lat": 49.79011783,
+        "lon": 12.32751436,
+        "zone": 51
+    },
+    "357": {
+        "name": "Ödschönlind",
+        "lat": 49.79901887,
+        "lon": 12.34967713,
+        "zone": 51
+    },
+    "358": {
+        "name": "Plößberg, Friedhof",
+        "lat": 49.7838969,
+        "lon": 12.3122158,
+        "zone": 51
+    },
+    "359": {
+        "name": "Plößberg, Gemeindehaus",
+        "lat": 49.7855394,
+        "lon": 12.31027168,
+        "zone": 51
+    },
+    "360": {
+        "name": "Plößberg, Haus Nr. 130",
+        "lat": 49.78383383,
+        "lon": 12.30519425,
+        "zone": 51
+    },
+    "361": {
+        "name": "Plößberg, Kreuzung",
+        "lat": 49.78862761,
+        "lon": 12.31370413,
+        "zone": 51
+    },
+    "362": {
+        "name": "Plößberg, Marktplatz",
+        "lat": 49.78,
+        "lon": 12.31,
+        "zone": 51
+    },
+    "363": {
+        "name": "Plößberg, Neustädter Straße",
+        "lat": 49.78131553,
+        "lon": 12.30352646,
+        "zone": 51
+    },
+    "364": {
+        "name": "Plößberg, Schlossstraße 9",
+        "lat": 49.78380675,
+        "lon": 12.30583366,
+        "zone": 51
+    },
+    "365": {
+        "name": "Plößberg, Seniorenheim",
+        "lat": 49.78245296,
+        "lon": 12.30555122,
+        "zone": 51
+    },
+    "366": {
+        "name": "Plößberger Weiher",
+        "lat": 49.78005551,
+        "lon": 12.32746412,
+        "zone": 51
+    },
+    "367": {
+        "name": "Prommenhof",
+        "lat": 49.77293647,
+        "lon": 12.32229204,
+        "zone": 51
+    },
+    "368": {
+        "name": "Rothhof",
+        "lat": 49.79231367,
+        "lon": 12.33234442,
+        "zone": 51
+    },
+    "369": {
+        "name": "Winkelmühle",
+        "lat": 49.78878426,
+        "lon": 12.32039432,
+        "zone": 51
+    },
+    "370": {
+        "name": "Betzenmühle",
+        "lat": 49.81499936,
+        "lon": 12.33347836,
+        "zone": 52
+    },
+    "371": {
+        "name": "Krähenhaus",
+        "lat": 49.80034077,
+        "lon": 12.31392292,
+        "zone": 52
+    },
+    "372": {
+        "name": "Schleif, Abzw.",
+        "lat": 49.79613399,
+        "lon": 12.29053746,
+        "zone": 52
+    },
+    "373": {
+        "name": "Schleif, Ort",
+        "lat": 49.79800257,
+        "lon": 12.2909479,
+        "zone": 52
+    },
+    "374": {
+        "name": "Schönkirch, Anger",
+        "lat": 49.79721215,
+        "lon": 12.29650858,
+        "zone": 52
+    },
+    "375": {
+        "name": "Schönkirch, Buswartehäuschen",
+        "lat": 49.793979841576,
+        "lon": 12.291604511501,
+        "zone": 52
+    },
+    "376": {
+        "name": "Schönkirch, Hauptstraße",
+        "lat": 49.792579431518,
+        "lon": 12.290032582209,
+        "zone": 52
+    },
+    "377": {
+        "name": "Schönkirch, Kellerhaus",
+        "lat": 49.78834614,
+        "lon": 12.29374197,
+        "zone": 52
+    },
+    "378": {
+        "name": "Schönkirch, Kreisstraße",
+        "lat": 49.79501184,
+        "lon": 12.2944051,
+        "zone": 52
+    },
+    "379": {
+        "name": "Schönthan",
+        "lat": 49.81097774,
+        "lon": 12.29348105,
+        "zone": 52
+    },
+    "380": {
+        "name": "Zanklhut",
+        "lat": 49.80427918,
+        "lon": 12.31478938,
+        "zone": 52
+    },
+    "381": {
+        "name": "Dürnkonreuth",
+        "lat": 49.8162098,
+        "lon": 12.3507753,
+        "zone": 53
+    },
+    "382": {
+        "name": "Erkersreuth",
+        "lat": 49.82175405,
+        "lon": 12.34327196,
+        "zone": 53
+    },
+    "383": {
+        "name": "Honnersreuth",
+        "lat": 49.82813445,
+        "lon": 12.35757128,
+        "zone": 53
+    },
+    "384": {
+        "name": "Honnersreuth, Abzw.",
+        "lat": 49.82562477,
+        "lon": 12.34172692,
+        "zone": 53
+    },
+    "385": {
+        "name": "Liebenstein",
+        "lat": 49.83078079,
+        "lon": 12.33338716,
+        "zone": 53
+    },
+    "386": {
+        "name": "Liebenstein, Bahnhof",
+        "lat": 49.83848053,
+        "lon": 12.3433308,
+        "zone": 53
+    },
+    "387": {
+        "name": "Liebenstein, Feuerwehrhaus",
+        "lat": 49.83161862,
+        "lon": 12.33259526,
+        "zone": 53
+    },
+    "388": {
+        "name": "Liebenstein, Kartonagenwerk",
+        "lat": 49.8365242490398,
+        "lon": 12.335681891926557,
+        "zone": 53
+    },
+    "389": {
+        "name": "Liebenstein, Siedlung",
+        "lat": 49.83028803,
+        "lon": 12.3324499,
+        "zone": 53
+    },
+    "390": {
+        "name": "Neuteichhof",
+        "lat": 49.82586317,
+        "lon": 12.34668612,
+        "zone": 53
+    },
+    "391": {
+        "name": "Stein",
+        "lat": 49.82393521,
+        "lon": 12.32641294,
+        "zone": 53
+    },
+    "392": {
+        "name": "Arnoldsreuth",
+        "lat": 49.92614441,
+        "lon": 12.02221411,
+        "zone": 54
+    },
+    "393": {
+        "name": "Dechantsees",
+        "lat": 49.93348311,
+        "lon": 12.00271499,
+        "zone": 54
+    },
+    "394": {
+        "name": "Harlachberg",
+        "lat": 49.92971009,
+        "lon": 12.02823427,
+        "zone": 54
+    },
+    "395": {
+        "name": "Pullenreuth",
+        "lat": 49.93031240082772,
+        "lon": 11.998015000524886,
+        "zone": 54
+    },
+    "396": {
+        "name": "Pullenreuth, Ort",
+        "lat": 49.9302769,
+        "lon": 11.99531557,
+        "zone": 54
+    },
+    "397": {
+        "name": "Tannenhäusl",
+        "lat": 49.93428407,
+        "lon": 12.02381494,
+        "zone": 54
+    },
+    "398": {
+        "name": "Dreihäuser",
+        "lat": 49.945830732339736,
+        "lon": 12.01088232829437,
+        "zone": 55
+    },
+    "399": {
+        "name": "Haid bei Pullenreuth",
+        "lat": 49.95584552,
+        "lon": 12.01114583,
+        "zone": 55
+    },
+    "400": {
+        "name": "Haidelfurth, Abzw.",
+        "lat": 49.93867758,
+        "lon": 11.99118204,
+        "zone": 55
+    },
+    "401": {
+        "name": "Höll Nr. 1a",
+        "lat": 49.94797972,
+        "lon": 11.99020843,
+        "zone": 55
+    },
+    "402": {
+        "name": "Höll Nr. 8",
+        "lat": 49.95278314,
+        "lon": 11.99511164,
+        "zone": 55
+    },
+    "403": {
+        "name": "Höll, Nr. 1 a",
+        "lat": 49.94797972,
+        "lon": 11.99020843,
+        "zone": 55
+    },
+    "404": {
+        "name": "Höll, Nr. 8",
+        "lat": 49.95278314,
+        "lon": 11.99511164,
+        "zone": 55
+    },
+    "405": {
+        "name": "Langentheilen",
+        "lat": 49.95172746,
+        "lon": 12.00665594,
+        "zone": 55
+    },
+    "406": {
+        "name": "Langentheilen, Abzw.",
+        "lat": 49.94961233,
+        "lon": 12.02428617,
+        "zone": 55
+    },
+    "407": {
+        "name": "Schindellohe",
+        "lat": 49.94274329,
+        "lon": 12.01563576,
+        "zone": 55
+    },
+    "408": {
+        "name": "Schindellohe, Abzw.",
+        "lat": 49.94231434,
+        "lon": 12.01515549,
+        "zone": 55
+    },
+    "409": {
+        "name": "Harlachhammer",
+        "lat": 49.93816109,
+        "lon": 12.03897505,
+        "zone": 68
+    },
+    "410": {
+        "name": "Pilgramsreuth",
+        "lat": 49.95272749,
+        "lon": 12.02817524,
+        "zone": 56
+    },
+    "411": {
+        "name": "Rothenfurth",
+        "lat": 49.95868408,
+        "lon": 12.03332638,
+        "zone": 56
+    },
+    "412": {
+        "name": "Haselbrunn b. Pullenreuth",
+        "lat": 49.90676788,
+        "lon": 11.98719437,
+        "zone": 57
+    },
+    "413": {
+        "name": "Kautzenhof",
+        "lat": 49.90417325,
+        "lon": 11.9778324,
+        "zone": 57
+    },
+    "414": {
+        "name": "Lochau, ehem. Schule",
+        "lat": 49.91611808,
+        "lon": 11.98076601,
+        "zone": 57
+    },
+    "415": {
+        "name": "Lochau, ehemalige Schule",
+        "lat": 49.91611808,
+        "lon": 11.98076601,
+        "zone": 57
+    },
+    "416": {
+        "name": "Lochau, Feuerwehrhaus",
+        "lat": 49.91643568,
+        "lon": 11.97567587,
+        "zone": 57
+    },
+    "417": {
+        "name": "Neuköslarn",
+        "lat": 49.89605659,
+        "lon": 11.99636886,
+        "zone": 57
+    },
+    "418": {
+        "name": "Kronau",
+        "lat": 49.87377992,
+        "lon": 11.99583678,
+        "zone": 58
+    },
+    "419": {
+        "name": "Trevesen, Abzw.",
+        "lat": 49.90664504,
+        "lon": 11.96928731,
+        "zone": 58
+    },
+    "420": {
+        "name": "Trevesen, Feuerwehrhaus",
+        "lat": 49.89037213,
+        "lon": 11.97567666,
+        "zone": 58
+    },
+    "421": {
+        "name": "Trevesen, Nr. 140",
+        "lat": 49.89520152222154,
+        "lon": 11.97087385158997,
+        "zone": 58
+    },
+    "422": {
+        "name": "Trevesen, Nr. 73",
+        "lat": 49.88937185,
+        "lon": 11.9736754,
+        "zone": 58
+    },
+    "423": {
+        "name": "Trevesen, Nr. 90",
+        "lat": 49.88989411,
+        "lon": 11.97227201,
+        "zone": 58
+    },
+    "424": {
+        "name": "Trevesenhammer",
+        "lat": 49.88396087,
+        "lon": 11.9766138,
+        "zone": 58
+    },
+    "425": {
+        "name": "Forsthof",
+        "lat": 49.85484805933677,
+        "lon": 12.15627547990111,
+        "zone": 59
+    },
+    "426": {
+        "name": "Josephshof",
+        "lat": 49.8495369,
+        "lon": 12.14834655,
+        "zone": 59
+    },
+    "427": {
+        "name": "Letten",
+        "lat": 49.85470028,
+        "lon": 12.12229971,
+        "zone": 59
+    },
+    "428": {
+        "name": "Premenreuth",
+        "lat": 49.84358119,
+        "lon": 12.13785116,
+        "zone": 59
+    },
+    "429": {
+        "name": "Reuth bei Erbendorf, Bahnhof",
+        "lat": 49.83987733,
+        "lon": 12.11823562,
+        "zone": 87
+    },
+    "430": {
+        "name": "Reuth bei Erbendorf, Dr. Witt Platz",
+        "lat": 49.84230438,
+        "lon": 12.12114926,
+        "zone": 59
+    },
+    "431": {
+        "name": "Röthenbach am Steinwald",
+        "lat": 49.85367574,
+        "lon": 12.12694543,
+        "zone": 59
+    },
+    "432": {
+        "name": "Aussiedlerhof Neubauer",
+        "lat": 49.84514667,
+        "lon": 12.3211745,
+        "zone": 60
+    },
+    "433": {
+        "name": "Geflügelfarm Tretter",
+        "lat": 49.85052045,
+        "lon": 12.32674498,
+        "zone": 60
+    },
+    "434": {
+        "name": "Lengenfeld b. Tirschenreuth",
+        "lat": 49.8393475,
+        "lon": 12.282919,
+        "zone": 60
+    },
+    "435": {
+        "name": "Lengenfeld bei Tirschenreuth",
+        "lat": 49.83939315,
+        "lon": 12.28407449,
+        "zone": 60
+    },
+    "436": {
+        "name": "Pilmersreuth an der Straße",
+        "lat": 49.83312485,
+        "lon": 12.30829162,
+        "zone": 60
+    },
+    "437": {
+        "name": "Rothenbürg, Gowerlhof",
+        "lat": 49.853452639686,
+        "lon": 12.290483496712,
+        "zone": 60
+    },
+    "438": {
+        "name": "Schmelitzhöhe",
+        "lat": 49.8622636,
+        "lon": 12.3383261,
+        "zone": 60
+    },
+    "439": {
+        "name": "Tirschenreuth, Tierheim",
+        "lat": 49.85450725,
+        "lon": 12.33102842,
+        "zone": 60
+    },
+    "440": {
+        "name": "Brunn",
+        "lat": 49.8600218,
+        "lon": 12.3960722,
+        "zone": 61
+    },
+    "441": {
+        "name": "Gründlbach",
+        "lat": 49.86421064,
+        "lon": 12.38646343,
+        "zone": 61
+    },
+    "442": {
+        "name": "Kleinkonreuth",
+        "lat": 49.86373002,
+        "lon": 12.3735883,
+        "zone": 61
+    },
+    "443": {
+        "name": "Lohnsitz",
+        "lat": 49.87641651,
+        "lon": 12.35369255,
+        "zone": 61
+    },
+    "444": {
+        "name": "Lohnsitz, Dorfteich",
+        "lat": 49.877049694864,
+        "lon": 12.352810729778,
+        "zone": 61
+    },
+    "445": {
+        "name": "Lohnsitz, Parkplatz Amtsgericht",
+        "lat": 49.8797186542272,
+        "lon": 12.3431919776312,
+        "zone": 61
+    },
+    "446": {
+        "name": "Lohnsitz, Schulbuswartehäuschen",
+        "lat": 49.8791696317765,
+        "lon": 12.3522289008571,
+        "zone": 61
+    },
+    "447": {
+        "name": "Marchaney",
+        "lat": 49.85889954927843,
+        "lon": 12.424839134393308,
+        "zone": 61
+    },
+    "448": {
+        "name": "Matzersreuth",
+        "lat": 49.873786622112,
+        "lon": 12.377022772838,
+        "zone": 61
+    },
+    "449": {
+        "name": "Matzersreuth, Feuerwehrhaus",
+        "lat": 49.8742914780651,
+        "lon": 12.3795774740675,
+        "zone": 61
+    },
+    "450": {
+        "name": "Gebhardtshöhe",
+        "lat": 49.88916891,
+        "lon": 12.38167976,
+        "zone": 62
+    },
+    "451": {
+        "name": "Pilmersreuth am Wald",
+        "lat": 49.90660047,
+        "lon": 12.42255698,
+        "zone": 62
+    },
+    "452": {
+        "name": "Wondreb, Ortsmitte",
+        "lat": 49.90839611,
+        "lon": 12.38457288,
+        "zone": 62
+    },
+    "453": {
+        "name": "Wondreb, Siedlung",
+        "lat": 49.90650892,
+        "lon": 12.38077444,
+        "zone": 62
+    },
+    "454": {
+        "name": "Wondrebhammer, Abzw.",
+        "lat": 49.8901929,
+        "lon": 12.3893666,
+        "zone": 62
+    },
+    "455": {
+        "name": "Zeidlweid",
+        "lat": 49.884182468951,
+        "lon": 12.355148029707,
+        "zone": 62
+    },
+    "456": {
+        "name": "Großklenau",
+        "lat": 49.89668302,
+        "lon": 12.34359868,
+        "zone": 63
+    },
+    "457": {
+        "name": "Höfen",
+        "lat": 49.8965898887389,
+        "lon": 12.334636103103,
+        "zone": 63
+    },
+    "459": {
+        "name": "Kleinklenau 3",
+        "lat": 49.8929320152475,
+        "lon": 12.3498466740441,
+        "zone": 63
+    },
+    "460": {
+        "name": "Kleinklenau 4",
+        "lat": 49.8920596140313,
+        "lon": 12.3509003234897,
+        "zone": 63
+    },
+    "461": {
+        "name": "Kleinklenau, Lange Äcker",
+        "lat": 49.8908102353179,
+        "lon": 12.3464966807427,
+        "zone": 63
+    },
+    "462": {
+        "name": "Kleinklenau,Ortsanfang",
+        "lat": 49.892048763418,
+        "lon": 12.348230132263,
+        "zone": 63
+    },
+    "463": {
+        "name": "Hohenwald",
+        "lat": 49.872815370816,
+        "lon": 12.293353610065,
+        "zone": 64
+    },
+    "464": {
+        "name": "Hohenwald 13",
+        "lat": 49.8732572120245,
+        "lon": 12.2916532696429,
+        "zone": 64
+    },
+    "465": {
+        "name": "Sägmühle bei Tirschenreuth",
+        "lat": 49.8773226,
+        "lon": 12.31210824,
+        "zone": 64
+    },
+    "466": {
+        "name": "Ziegelhütte bei Tirschenreuth",
+        "lat": 49.87677037,
+        "lon": 12.30567183,
+        "zone": 64
+    },
+    "467": {
+        "name": "Holzmühle",
+        "lat": 49.92226260906,
+        "lon": 12.384014795364,
+        "zone": 65
+    },
+    "468": {
+        "name": "Holzmühle, Abzw.",
+        "lat": 49.92257936,
+        "lon": 12.37017816,
+        "zone": 65
+    },
+    "469": {
+        "name": "Rosall",
+        "lat": 49.93410796,
+        "lon": 12.37079418,
+        "zone": 65
+    },
+    "470": {
+        "name": "Lodermühl",
+        "lat": 49.85841431,
+        "lon": 12.35337611,
+        "zone": 66
+    },
+    "471": {
+        "name": "Tirschenreuth, Abzw. Krankenhaus",
+        "lat": 49.88488496,
+        "lon": 12.3243704,
+        "zone": 67
+    },
+    "472": {
+        "name": "Tirschenreuth, ALDI",
+        "lat": 49.874251481051,
+        "lon": 12.34082229913,
+        "zone": 67
+    },
+    "473": {
+        "name": "Tirschenreuth, Annastraße/Georgenstraße",
+        "lat": 49.8855620850866,
+        "lon": 12.318333124252,
+        "zone": 67
+    },
+    "474": {
+        "name": "Tirschenreuth, Bahnhofstr. 14",
+        "lat": 49.878217365331,
+        "lon": 12.334402984322,
+        "zone": 67
+    },
+    "475": {
+        "name": "Tirschenreuth, Bahnhofstr. 28",
+        "lat": 49.879553249971,
+        "lon": 12.329805869069,
+        "zone": 67
+    },
+    "476": {
+        "name": "Tirschenreuth, Bärnauer Straße",
+        "lat": 49.863074339639,
+        "lon": 12.339140454614,
+        "zone": 67
+    },
+    "477": {
+        "name": "Tirschenreuth, BRK Seniorenheim Ziegelanger/Egerstraße",
+        "lat": 49.885590857793,
+        "lon": 12.347609472343,
+        "zone": 67
+    },
+    "478": {
+        "name": "Tirschenreuth, Büttellochweg 21",
+        "lat": 49.8755688000097,
+        "lon": 12.3451135113973,
+        "zone": 67
+    },
+    "479": {
+        "name": "Tirschenreuth, Büttellochweg 60",
+        "lat": 49.87317155397,
+        "lon": 12.346678095061,
+        "zone": 67
+    },
+    "480": {
+        "name": "Tirschenreuth, Deschplatz",
+        "lat": 49.87599631,
+        "lon": 12.3392719,
+        "zone": 67
+    },
+    "481": {
+        "name": "Tirschenreuth, Egerstraße/Karlsbader Straße",
+        "lat": 49.8858980733356,
+        "lon": 12.3460040754552,
+        "zone": 67
+    },
+    "482": {
+        "name": "Tirschenreuth, Einsteinstraße",
+        "lat": 49.8692203941201,
+        "lon": 12.3454579484307,
+        "zone": 67
+    },
+    "483": {
+        "name": "Tirschenreuth, Elisabethstraße",
+        "lat": 49.885074982873,
+        "lon": 12.333582077991,
+        "zone": 67
+    },
+    "484": {
+        "name": "Tirschenreuth, Evangelische Kirche",
+        "lat": 49.87449515,
+        "lon": 12.34056791,
+        "zone": 67
+    },
+    "485": {
+        "name": "Tirschenreuth, Evangelischer Kindergarten",
+        "lat": 49.87531305676933,
+        "lon": 12.340819711708816,
+        "zone": 67
+    },
+    "486": {
+        "name": "Tirschenreuth, Falkenberger Str. 1",
+        "lat": 49.8803367518703,
+        "lon": 12.3229113401229,
+        "zone": 67
+    },
+    "487": {
+        "name": "Tirschenreuth, Florianstraße",
+        "lat": 49.871238457354,
+        "lon": 12.336897018423,
+        "zone": 67
+    },
+    "488": {
+        "name": "Tirschenreuth, Franz-Heldmann-Str. 27",
+        "lat": 49.8837234059038,
+        "lon": 12.3201855223561,
+        "zone": 67
+    },
+    "489": {
+        "name": "Tirschenreuth, Franz-Heldmann-Straße/ Hammstraße",
+        "lat": 49.8850422138943,
+        "lon": 12.3098826411101,
+        "zone": 67
+    },
+    "490": {
+        "name": "Tirschenreuth, Franz-Heldmann-Straße/Festplatz",
+        "lat": 49.883872819412,
+        "lon": 12.316351946215,
+        "zone": 67
+    },
+    "491": {
+        "name": "Tirschenreuth, Friedhofweg/Goethestraße",
+        "lat": 49.8831464069562,
+        "lon": 12.3365229359363,
+        "zone": 67
+    },
+    "492": {
+        "name": "Tirschenreuth, Friedlandstr. 25",
+        "lat": 49.8869949659039,
+        "lon": 12.3362671644486,
+        "zone": 67
+    },
+    "493": {
+        "name": "Tirschenreuth, Friedrichstraße",
+        "lat": 49.872887957219,
+        "lon": 12.343149572664,
+        "zone": 67
+    },
+    "494": {
+        "name": "Tirschenreuth, Friedrichstraße/Reitverein",
+        "lat": 49.8719095853459,
+        "lon": 12.3491578663188,
+        "zone": 67
+    },
+    "495": {
+        "name": "Tirschenreuth, Frühlingstraße/Georg-Geyer-Ring",
+        "lat": 49.8817863471477,
+        "lon": 12.3143697504593,
+        "zone": 67
+    },
+    "496": {
+        "name": "Tirschenreuth, Gartenstraße/Elsa-Brandström-Straße",
+        "lat": 49.8828959380626,
+        "lon": 12.3127558959569,
+        "zone": 67
+    },
+    "497": {
+        "name": "Tirschenreuth, Gewerbegebiet Süd",
+        "lat": 49.868714915177,
+        "lon": 12.341445457672,
+        "zone": 67
+    },
+    "498": {
+        "name": "Tirschenreuth, Gh. Zeitlos",
+        "lat": 49.8843767,
+        "lon": 12.30949289,
+        "zone": 67
+    },
+    "499": {
+        "name": "Tirschenreuth, Grundschule",
+        "lat": 49.874749855344,
+        "lon": 12.338168199361,
+        "zone": 67
+    },
+    "500": {
+        "name": "Tirschenreuth, Gymnasium",
+        "lat": 49.888225637179,
+        "lon": 12.32525737322,
+        "zone": 67
+    },
+    "501": {
+        "name": "Tirschenreuth, Hubertusstraße/Hasenweg",
+        "lat": 49.8829276732185,
+        "lon": 12.3230391097082,
+        "zone": 67
+    },
+    "502": {
+        "name": "Tirschenreuth, Johann-Brunner-Str. 10",
+        "lat": 49.8823537871161,
+        "lon": 12.3421958087715,
+        "zone": 67
+    },
+    "503": {
+        "name": "Tirschenreuth, Johann-Keiner-Weg 15",
+        "lat": 49.8799442941844,
+        "lon": 12.3320997056998,
+        "zone": 67
+    },
+    "504": {
+        "name": "Tirschenreuth, Keramische Werke",
+        "lat": 49.87961129,
+        "lon": 12.31882156,
+        "zone": 67
+    },
+    "505": {
+        "name": "Tirschenreuth, Kettelerhaus",
+        "lat": 49.873569707526,
+        "lon": 12.341129438123,
+        "zone": 67
+    },
+    "506": {
+        "name": "Tirschenreuth, Kindergarten/Friedhof",
+        "lat": 49.884766668457,
+        "lon": 12.335686300041,
+        "zone": 67
+    },
+    "507": {
+        "name": "Tirschenreuth, Kirchplatz",
+        "lat": 49.8792847816326,
+        "lon": 12.3361047625806,
+        "zone": 67
+    },
+    "508": {
+        "name": "Tirschenreuth, Kleinklenauer Straße/Kanonikus-Mehler-Str.",
+        "lat": 49.8844983,
+        "lon": 12.3379158,
+        "zone": 67
+    },
+    "509": {
+        "name": "Tirschenreuth, Kochstraße/Stichaner Straße",
+        "lat": 49.8764376268639,
+        "lon": 12.337260880015,
+        "zone": 67
+    },
+    "510": {
+        "name": "Tirschenreuth, Kornbühlstraße/Jobcenter",
+        "lat": 49.883714016586,
+        "lon": 12.311937671677,
+        "zone": 67
+    },
+    "511": {
+        "name": "Tirschenreuth, Kornbühlstraße/Pleierstraße",
+        "lat": 49.882009695005,
+        "lon": 12.318664385582,
+        "zone": 67
+    },
+    "512": {
+        "name": "Tirschenreuth, Kornbühlstraße/Wiesenweg",
+        "lat": 49.8818434430384,
+        "lon": 12.3172432500375,
+        "zone": 67
+    },
+    "513": {
+        "name": "Tirschenreuth, Krankenhaus",
+        "lat": 49.88560713,
+        "lon": 12.33035212,
+        "zone": 67
+    },
+    "514": {
+        "name": "Tirschenreuth, Landratsamt/Fischhofpark",
+        "lat": 49.88041825,
+        "lon": 12.34235331,
+        "zone": 67
+    },
+    "515": {
+        "name": "Tirschenreuth, Lengenfelder Weg/Am Stadtteich",
+        "lat": 49.8730574621107,
+        "lon": 12.3351453110524,
+        "zone": 67
+    },
+    "516": {
+        "name": "Tirschenreuth, Lengenfelder Weg/Unterführung",
+        "lat": 49.8718207089932,
+        "lon": 12.3334626768724,
+        "zone": 67
+    },
+    "517": {
+        "name": "Tirschenreuth, Lindenweg 20",
+        "lat": 49.886915347126,
+        "lon": 12.329764091254,
+        "zone": 67
+    },
+    "518": {
+        "name": "Tirschenreuth, Lindenweg 23",
+        "lat": 49.8900064628073,
+        "lon": 12.3294231639009,
+        "zone": 67
+    },
+    "519": {
+        "name": "Tirschenreuth, Lindenweg/Buchenweg",
+        "lat": 49.8861391043082,
+        "lon": 12.3298266259178,
+        "zone": 67
+    },
+    "520": {
+        "name": "Tirschenreuth, Marienbader Straße",
+        "lat": 49.8869377918893,
+        "lon": 12.3470176239256,
+        "zone": 67
+    },
+    "521": {
+        "name": "Tirschenreuth, Marienstraße",
+        "lat": 49.8726388905752,
+        "lon": 12.338490962258,
+        "zone": 67
+    },
+    "522": {
+        "name": "Tirschenreuth, Marktplatz",
+        "lat": 49.87814015,
+        "lon": 12.33716534,
+        "zone": 67
+    },
+    "523": {
+        "name": "Tirschenreuth, Martin-Luther-Str. 6",
+        "lat": 49.8752263322987,
+        "lon": 12.3424664727128,
+        "zone": 67
+    },
+    "524": {
+        "name": "Tirschenreuth, Maurer-Center",
+        "lat": 49.880298569569,
+        "lon": 12.328666752947,
+        "zone": 67
+    },
+    "525": {
+        "name": "Tirschenreuth, Max-Reger-Straße",
+        "lat": 49.8828250333521,
+        "lon": 12.3322606079089,
+        "zone": 67
+    },
+    "526": {
+        "name": "Tirschenreuth, Metzgerstr./Schlipphackst",
+        "lat": 49.8810793064085,
+        "lon": 12.3312780599941,
+        "zone": 67
+    },
+    "527": {
+        "name": "Tirschenreuth, Mittelschule/Seniorenheim",
+        "lat": 49.88126035,
+        "lon": 12.33740544,
+        "zone": 67
+    },
+    "528": {
+        "name": "Tirschenreuth, Mitterteicher Straße",
+        "lat": 49.882077397306,
+        "lon": 12.326987248688,
+        "zone": 67
+    },
+    "529": {
+        "name": "Tirschenreuth, Mitterweg",
+        "lat": 49.870005681867,
+        "lon": 12.33973609831,
+        "zone": 67
+    },
+    "530": {
+        "name": "Tirschenreuth, Mozartstraße",
+        "lat": 49.8839504,
+        "lon": 12.330479401852,
+        "zone": 67
+    },
+    "531": {
+        "name": "Tirschenreuth, Mühlbühlstraße",
+        "lat": 49.879589017677,
+        "lon": 12.333538404558,
+        "zone": 67
+    },
+    "532": {
+        "name": "Tirschenreuth, Neulerchenfeldweg/Theresienstraße",
+        "lat": 49.87030498722,
+        "lon": 12.3353322308862,
+        "zone": 67
+    },
+    "533": {
+        "name": "Tirschenreuth, Parkplatz TEO",
+        "lat": 49.879607511277,
+        "lon": 12.332428431257,
+        "zone": 67
+    },
+    "534": {
+        "name": "Tirschenreuth, Paul-Straub-Str. 9",
+        "lat": 49.8817006504976,
+        "lon": 12.3313272665314,
+        "zone": 67
+    },
+    "535": {
+        "name": "Tirschenreuth, Peterangerstr. 1",
+        "lat": 49.8830195413922,
+        "lon": 12.3302744361997,
+        "zone": 67
+    },
+    "536": {
+        "name": "Tirschenreuth, Planerstr. 11",
+        "lat": 49.884415266443,
+        "lon": 12.342009603032,
+        "zone": 67
+    },
+    "537": {
+        "name": "Tirschenreuth, Platz am See",
+        "lat": 49.8783399078903,
+        "lon": 12.3389436421455,
+        "zone": 67
+    },
+    "538": {
+        "name": "Tirschenreuth, Pointweg 15",
+        "lat": 49.881963821355,
+        "lon": 12.3228424155623,
+        "zone": 67
+    },
+    "539": {
+        "name": "Tirschenreuth, Pointweg/Schützenstraße",
+        "lat": 49.8818243294903,
+        "lon": 12.3248596436051,
+        "zone": 67
+    },
+    "540": {
+        "name": "Tirschenreuth, Richard-Wagner-Str. 4",
+        "lat": 49.8830829169597,
+        "lon": 12.3317996828841,
+        "zone": 67
+    },
+    "541": {
+        "name": "Tirschenreuth, Rosenweg 4",
+        "lat": 49.883998912494,
+        "lon": 12.339934181068,
+        "zone": 67
+    },
+    "542": {
+        "name": "Tirschenreuth, Rothenbürger Straße",
+        "lat": 49.8683641935922,
+        "lon": 12.3299890899577,
+        "zone": 67
+    },
+    "543": {
+        "name": "Tirschenreuth, Sägmühlweg 11",
+        "lat": 49.8775123997548,
+        "lon": 12.3153292915054,
+        "zone": 67
+    },
+    "544": {
+        "name": "Tirschenreuth, Schlesierstraße",
+        "lat": 49.8863002089563,
+        "lon": 12.3441607126821,
+        "zone": 67
+    },
+    "545": {
+        "name": "Tirschenreuth, Schmellerstraße/Angermannstraße",
+        "lat": 49.8760761779685,
+        "lon": 12.3355979188891,
+        "zone": 67
+    },
+    "546": {
+        "name": "Tirschenreuth, Schützenstraße/Jägerstraße",
+        "lat": 49.8828832681058,
+        "lon": 12.3249186671247,
+        "zone": 67
+    },
+    "547": {
+        "name": "Tirschenreuth, Schwimmbad",
+        "lat": 49.88385323,
+        "lon": 12.34946372,
+        "zone": 67
+    },
+    "548": {
+        "name": "Tirschenreuth, Sebastianstr. 44",
+        "lat": 49.8719730268778,
+        "lon": 12.3396520545865,
+        "zone": 67
+    },
+    "549": {
+        "name": "Tirschenreuth, Siedlung Rote Erde/Stiftlandring",
+        "lat": 49.8858537433158,
+        "lon": 12.3239813995842,
+        "zone": 67
+    },
+    "550": {
+        "name": "Tirschenreuth, St.-Hedwig-Straße/Höpflweg",
+        "lat": 49.885004174067,
+        "lon": 12.3208325210961,
+        "zone": 67
+    },
+    "551": {
+        "name": "Tirschenreuth, St.-Hedwig-Straße/Mitterteicher Straße",
+        "lat": 49.885620830867,
+        "lon": 12.32339087791,
+        "zone": 67
+    },
+    "552": {
+        "name": "Tirschenreuth, Stiftlandring 11",
+        "lat": 49.888491072834,
+        "lon": 12.32782264178,
+        "zone": 67
+    },
+    "553": {
+        "name": "Tirschenreuth, Stiftlandring 18",
+        "lat": 49.8869949940695,
+        "lon": 12.3274747711141,
+        "zone": 67
+    },
+    "554": {
+        "name": "Tirschenreuth, Tachauer Straße",
+        "lat": 49.8836187470015,
+        "lon": 12.3448789227703,
+        "zone": 67
+    },
+    "555": {
+        "name": "Tirschenreuth, Tachauer Straße/ Planer Straße",
+        "lat": 49.8832604752334,
+        "lon": 12.3425796960827,
+        "zone": 67
+    },
+    "556": {
+        "name": "Tirschenreuth, Tachauer Straße/Klenauer Weg",
+        "lat": 49.883336537182,
+        "lon": 12.3407198654712,
+        "zone": 67
+    },
+    "557": {
+        "name": "Tirschenreuth, Wallensteinstraße",
+        "lat": 49.8862857211756,
+        "lon": 12.3405911096285,
+        "zone": 67
+    },
+    "558": {
+        "name": "Tirschenreuth, Weseritzer Straße/Breslauer Straße",
+        "lat": 49.88504847531,
+        "lon": 12.3447248211298,
+        "zone": 67
+    },
+    "559": {
+        "name": "Tirschenreuth, ZOB Großparkplatz",
+        "lat": 49.87697784,
+        "lon": 12.3331387,
+        "zone": 67
+    },
+    "560": {
+        "name": "Burgruine Weißenstein",
+        "lat": 49.9134794,
+        "lon": 12.08552952,
+        "zone": 68
+    },
+    "561": {
+        "name": "Hard",
+        "lat": 49.94457641,
+        "lon": 12.08571573,
+        "zone": 68
+    },
+    "562": {
+        "name": "Hohenhard, Abzw. Spitzerberg",
+        "lat": 49.93297077,
+        "lon": 12.05507873,
+        "zone": 68
+    },
+    "563": {
+        "name": "Hohenhard, Bachnest",
+        "lat": 49.93281486,
+        "lon": 12.06077525,
+        "zone": 68
+    },
+    "564": {
+        "name": "Hohenhard, Kalvarienbergstraße 14",
+        "lat": 49.93005777,
+        "lon": 12.06824805,
+        "zone": 68
+    },
+    "565": {
+        "name": "Hohenhard, Kalvarienbergstraße 36",
+        "lat": 49.92626541,
+        "lon": 12.0779572,
+        "zone": 68
+    },
+    "566": {
+        "name": "Kaltenlohe, Abzw.",
+        "lat": 49.93780681,
+        "lon": 12.07317662,
+        "zone": 68
+    },
+    "567": {
+        "name": "Marktredwitzer Haus",
+        "lat": 49.9268611,
+        "lon": 12.08448532,
+        "zone": 68
+    },
+    "568": {
+        "name": "Helmbrechtsmühle",
+        "lat": 49.95189132,
+        "lon": 12.10548358,
+        "zone": 69
+    },
+    "569": {
+        "name": "Poppenreuth",
+        "lat": 49.9485522,
+        "lon": 12.09120353,
+        "zone": 69
+    },
+    "570": {
+        "name": "Schafbruck",
+        "lat": 49.94491886,
+        "lon": 12.11202545,
+        "zone": 69
+    },
+    "571": {
+        "name": "Stemetsbach, Abzw.",
+        "lat": 49.95659998,
+        "lon": 12.0949458,
+        "zone": 69
+    },
+    "572": {
+        "name": "Stieglmühle, Abzw.",
+        "lat": 49.95862858,
+        "lon": 12.09369527,
+        "zone": 69
+    },
+    "573": {
+        "name": "Walbenreuth",
+        "lat": 49.95213343,
+        "lon": 12.07529907,
+        "zone": 69
+    },
+    "574": {
+        "name": "Wolfersreuth",
+        "lat": 49.96618986,
+        "lon": 12.08348304,
+        "zone": 69
+    },
+    "575": {
+        "name": "Kössain",
+        "lat": 49.97736577,
+        "lon": 11.99083659,
+        "zone": 70
+    },
+    "576": {
+        "name": "Rodenzenreuth",
+        "lat": 49.97708087,
+        "lon": 12.0242531,
+        "zone": 70
+    },
+    "577": {
+        "name": "Schurbach",
+        "lat": 49.97065855,
+        "lon": 11.99117164,
+        "zone": 70
+    },
+    "578": {
+        "name": "Masch",
+        "lat": 49.95298615,
+        "lon": 12.06087893,
+        "zone": 71
+    },
+    "579": {
+        "name": "Waldershof, Bahnhof",
+        "lat": 49.98297857,
+        "lon": 12.05894089,
+        "zone": 72
+    },
+    "580": {
+        "name": "Waldershof, Marktplatz",
+        "lat": 49.97774658,
+        "lon": 12.06327108,
+        "zone": 72
+    },
+    "581": {
+        "name": "Waldershof, Siedlung",
+        "lat": 49.98944284,
+        "lon": 12.06832258,
+        "zone": 72
+    },
+    "582": {
+        "name": "Waldershof, Ziegelanger",
+        "lat": 49.98157266,
+        "lon": 12.06824242,
+        "zone": 72
+    },
+    "584": {
+        "name": "Egerteich",
+        "lat": 50.02870512,
+        "lon": 12.34568048,
+        "zone": 74
+    },
+    "585": {
+        "name": "Hundsbach",
+        "lat": 50.02401904,
+        "lon": 12.32949374,
+        "zone": 74
+    },
+    "586": {
+        "name": "Hundsbach, Siedlung",
+        "lat": 50.02149668,
+        "lon": 12.32309628,
+        "zone": 74
+    },
+    "587": {
+        "name": "Schloppach",
+        "lat": 50.02312083,
+        "lon": 12.34369298,
+        "zone": 74
+    },
+    "588": {
+        "name": "Groppenheim",
+        "lat": 50.0189761,
+        "lon": 12.24773355,
+        "zone": 75
+    },
+    "589": {
+        "name": "Münchenreuth",
+        "lat": 50.03617231,
+        "lon": 12.29186334,
+        "zone": 75
+    },
+    "590": {
+        "name": "Münchenreuth, Kappl",
+        "lat": 50.02870426,
+        "lon": 12.27669891,
+        "zone": 75
+    },
+    "591": {
+        "name": "Pechtnersreuth",
+        "lat": 50.04263527,
+        "lon": 12.28615823,
+        "zone": 75
+    },
+    "592": {
+        "name": "Schottenhof",
+        "lat": 50.03353316,
+        "lon": 12.30037211,
+        "zone": 75
+    },
+    "593": {
+        "name": "Hatzenreuth",
+        "lat": 50.01073284,
+        "lon": 12.37646622,
+        "zone": 76
+    },
+    "594": {
+        "name": "Mammersreuth",
+        "lat": 50.01611941,
+        "lon": 12.3600461,
+        "zone": 76
+    },
+    "595": {
+        "name": "Pfudermühle",
+        "lat": 49.99576612,
+        "lon": 12.38330192,
+        "zone": 76
+    },
+    "596": {
+        "name": "Querenbach",
+        "lat": 49.9966608,
+        "lon": 12.39448182,
+        "zone": 76
+    },
+    "597": {
+        "name": "Kondrau",
+        "lat": 49.99173524,
+        "lon": 12.28804128,
+        "zone": 77
+    },
+    "598": {
+        "name": "Netzstahl",
+        "lat": 50.004735,
+        "lon": 12.26947001,
+        "zone": 77
+    },
+    "599": {
+        "name": "Wolfsbühl, Abzw.",
+        "lat": 50.00523754,
+        "lon": 12.26392227,
+        "zone": 77
+    },
+    "600": {
+        "name": "Mitterhof",
+        "lat": 50.013323936132,
+        "lon": 12.318374578574,
+        "zone": 78
+    },
+    "601": {
+        "name": "Waldsassen, Abzw. Neusorg",
+        "lat": 50.02749123,
+        "lon": 12.30781777,
+        "zone": 78
+    },
+    "602": {
+        "name": "Waldsassen, Aldi",
+        "lat": 50.002825395323,
+        "lon": 12.299796580461,
+        "zone": 78
+    },
+    "603": {
+        "name": "Waldsassen, Altenheim St. Martin",
+        "lat": 49.99665771,
+        "lon": 12.30385501,
+        "zone": 78
+    },
+    "604": {
+        "name": "Waldsassen, Basilikaplatz",
+        "lat": 50.00369943,
+        "lon": 12.30822825,
+        "zone": 78
+    },
+    "605": {
+        "name": "Waldsassen, Chodauer Straße",
+        "lat": 50.00769655,
+        "lon": 12.30542145,
+        "zone": 78
+    },
+    "606": {
+        "name": "Waldsassen, Gasthof Egerländer",
+        "lat": 50.00102142,
+        "lon": 12.29789435,
+        "zone": 78
+    },
+    "607": {
+        "name": "Waldsassen, Josef-Hierl-Straße Abzw.",
+        "lat": 49.99141336,
+        "lon": 12.31762513,
+        "zone": 78
+    },
+    "608": {
+        "name": "Waldsassen, Joseph-Wiesnet-Straße",
+        "lat": 50.00211467,
+        "lon": 12.30253071,
+        "zone": 78
+    },
+    "609": {
+        "name": "Waldsassen, Krankenhaus",
+        "lat": 50.00651604,
+        "lon": 12.30714911,
+        "zone": 78
+    },
+    "610": {
+        "name": "Waldsassen, Lämmerstraße",
+        "lat": 50.00022225,
+        "lon": 12.3074488,
+        "zone": 78
+    },
+    "611": {
+        "name": "Waldsassen, Pfaffenreuther Berg",
+        "lat": 49.995434706109,
+        "lon": 12.31365032043,
+        "zone": 78
+    },
+    "612": {
+        "name": "Waldsassen, Schützenstraße",
+        "lat": 50.01098505,
+        "lon": 12.29925552,
+        "zone": 78
+    },
+    "613": {
+        "name": "Fichtenschacht",
+        "lat": 49.90000448,
+        "lon": 12.19544028,
+        "zone": 79
+    },
+    "614": {
+        "name": "Tirschnitz",
+        "lat": 49.91696443,
+        "lon": 12.16062742,
+        "zone": 79
+    },
+    "615": {
+        "name": "Wiesau, Autohaus Schönberger",
+        "lat": 49.90358404493,
+        "lon": 12.194196550365,
+        "zone": 79
+    },
+    "616": {
+        "name": "Wiesau, Bahnhof",
+        "lat": 49.911634612763,
+        "lon": 12.190380009787,
+        "zone": 85
+    },
+    "617": {
+        "name": "Wiesau, Egerstraße",
+        "lat": 49.90727686,
+        "lon": 12.18419729,
+        "zone": 79
+    },
+    "618": {
+        "name": "Wiesau, Hauptstraße 66",
+        "lat": 49.90747432,
+        "lon": 12.18983595,
+        "zone": 79
+    },
+    "619": {
+        "name": "Wiesau, Marktplatz",
+        "lat": 49.91045048,
+        "lon": 12.18370989,
+        "zone": 79
+    },
+    "620": {
+        "name": "Wiesau, Ottobadstraße",
+        "lat": 49.91088723,
+        "lon": 12.17753393,
+        "zone": 79
+    },
+    "621": {
+        "name": "Wiesau, Sparkasse",
+        "lat": 49.90869245,
+        "lon": 12.18317668,
+        "zone": 79
+    },
+    "622": {
+        "name": "Wiesau, Volksschule",
+        "lat": 49.909227193988,
+        "lon": 12.180739029578,
+        "zone": 79
+    },
+    "623": {
+        "name": "Güttern, Abzw.",
+        "lat": 49.89484862,
+        "lon": 12.14074405,
+        "zone": 80
+    },
+    "624": {
+        "name": "Kornthan",
+        "lat": 49.90006914,
+        "lon": 12.16227522,
+        "zone": 80
+    },
+    "625": {
+        "name": "Muckenthal",
+        "lat": 49.88696469,
+        "lon": 12.14260216,
+        "zone": 80
+    },
+    "626": {
+        "name": "Muckenthal, Abzw.",
+        "lat": 49.8959143,
+        "lon": 12.14850764,
+        "zone": 80
+    },
+    "627": {
+        "name": "Leugas",
+        "lat": 49.90671587,
+        "lon": 12.21183261,
+        "zone": 81
+    },
+    "628": {
+        "name": "Schönhaid, Siedlung",
+        "lat": 49.8958956,
+        "lon": 12.19745367,
+        "zone": 81
+    },
+    "629": {
+        "name": "Schönhaid, Sparkasse",
+        "lat": 49.8902005,
+        "lon": 12.19809176,
+        "zone": 81
+    },
+    "630": {
+        "name": "Schönfeld",
+        "lat": 49.92306256,
+        "lon": 12.19294901,
+        "zone": 82
+    },
+    "631": {
+        "name": "Triebendorf",
+        "lat": 49.92369813,
+        "lon": 12.17400202,
+        "zone": 82
+    },
+    "632": {
+        "name": "Altglashütte, Freibad",
+        "lat": 49.7682036,
+        "lon": 12.38861395,
+        "zone": 88
+    },
+    "633": {
+        "name": "Silberhütte",
+        "lat": 49.75880904,
+        "lon": 12.38887381,
+        "zone": 88
+    },
+    "634": {
+        "name": "Altglashütte, oberes Dorf",
+        "lat": 49.768934164726055,
+        "lon": 12.388758987696832,
+        "zone": 88
+    },
+    "635": {
+        "name": "Altglashütte, Gasthof Blei",
+        "lat": 49.7726658,
+        "lon": 12.3881806,
+        "zone": 88
+    },
+    "636": {
+        "name": "Birkholm (hof)",
+        "lat": 49.81661248,
+        "lon": 12.39031897,
+        "zone": 89
+    },
+    "637": {
+        "name": "Hohenthan",
+        "lat": 49.80323007,
+        "lon": 12.38656416,
+        "zone": 89
+    },
+    "638": {
+        "name": "Hohenthan, Umgehung",
+        "lat": 49.80158781,
+        "lon": 12.38225116,
+        "zone": 89
+    },
+    "639": {
+        "name": "Kaltenmühle",
+        "lat": 49.80465185,
+        "lon": 12.39172115,
+        "zone": 89
+    },
+    "640": {
+        "name": "Thanhausen, Haus Nr. 87",
+        "lat": 49.80585813,
+        "lon": 12.40531357,
+        "zone": 89
+    },
+    "641": {
+        "name": "Thanhausen, Kreuz",
+        "lat": 49.80378569,
+        "lon": 12.39788835,
+        "zone": 89
+    },
+    "642": {
+        "name": "Thanhausen, Mehrzweckhalle",
+        "lat": 49.800261771748,
+        "lon": 12.399739141149,
+        "zone": 89
+    },
+    "643": {
+        "name": "Thanhausen, Schlossplatz",
+        "lat": 49.802651053094,
+        "lon": 12.400222062377,
+        "zone": 89
+    },
+    "644": {
+        "name": "Ziegelhütte bei Hohenthan",
+        "lat": 49.79854487,
+        "lon": 12.35992328,
+        "zone": 89
+    },
+    "645": {
+        "name": "Iglersreuth",
+        "lat": 49.81346758,
+        "lon": 12.37081938,
+        "zone": 89
+    },
+    "646": {
+        "name": "Bärnau, Bartmühle",
+        "lat": 49.811365273678,
+        "lon": 12.402119582209,
+        "zone": 89
+    },
+    "647": {
+        "name": "Thanhausen Lindenweg/Birkenweg",
+        "lat": 49.80028211859024,
+        "lon": 12.404347811639417,
+        "zone": 89
+    },
+    "648": {
+        "name": "Thanhausen, Flusshüttenweg 10",
+        "lat": 49.7976211,
+        "lon": 12.3971018,
+        "zone": 89
+    },
+    "649": {
+        "name": "Bärnau, Bahnhofstraße 19 a",
+        "lat": 49.81021011,
+        "lon": 12.42753662,
+        "zone": 90
+    },
+    "650": {
+        "name": "Bärnau, Gasthof Zum Max´n",
+        "lat": 49.81073014,
+        "lon": 12.43492756,
+        "zone": 90
+    },
+    "651": {
+        "name": "Bärnau, Geschichtspark",
+        "lat": 49.80885903,
+        "lon": 12.43001487,
+        "zone": 90
+    },
+    "652": {
+        "name": "Bärnau, Marktplatz",
+        "lat": 49.81118188,
+        "lon": 12.43074091,
+        "zone": 90
+    },
+    "653": {
+        "name": "Bärnau, Naaber Straße",
+        "lat": 49.80540114,
+        "lon": 12.42710991,
+        "zone": 90
+    },
+    "654": {
+        "name": "Bärnau, Paulusbrunner Straße",
+        "lat": 49.80727253,
+        "lon": 12.44438835,
+        "zone": 90
+    },
+    "655": {
+        "name": "Bärnau, Post",
+        "lat": 49.80974737,
+        "lon": 12.43143366,
+        "zone": 90
+    },
+    "656": {
+        "name": "Bärnau, Schule",
+        "lat": 49.80764875,
+        "lon": 12.43746438,
+        "zone": 90
+    },
+    "657": {
+        "name": "Bärnau, Tachauer Straße",
+        "lat": 49.80968011,
+        "lon": 12.438915,
+        "zone": 90
+    },
+    "658": {
+        "name": "Greim",
+        "lat": 49.79939007,
+        "lon": 12.41357428,
+        "zone": 90
+    },
+    "659": {
+        "name": "Grenzalm",
+        "lat": 49.79295327,
+        "lon": 12.45979047,
+        "zone": 90
+    },
+    "660": {
+        "name": "Heimhof",
+        "lat": 49.8113172,
+        "lon": 12.411132,
+        "zone": 90
+    },
+    "661": {
+        "name": "Heimhof, Richtung Liebenstein",
+        "lat": 49.81091621,
+        "lon": 12.41361169,
+        "zone": 90
+    },
+    "662": {
+        "name": "Heimhof, Richtung Schwarzenbach",
+        "lat": 49.81100449591637,
+        "lon": 12.413430896325686,
+        "zone": 90
+    },
+    "663": {
+        "name": "Naab",
+        "lat": 49.79961823,
+        "lon": 12.42663772,
+        "zone": 90
+    },
+    "664": {
+        "name": "Stöberlhof",
+        "lat": 49.8029455,
+        "lon": 12.45280726,
+        "zone": 90
+    },
+    "665": {
+        "name": "Bärnau, Postkeller",
+        "lat": 49.81338133100635,
+        "lon": 12.432556782872757,
+        "zone": 90
+    },
+    "666": {
+        "name": "Bärnau, Schmuckerhof",
+        "lat": 49.799972100063,
+        "lon": 12.467866267459,
+        "zone": 90
+    },
+    "667": {
+        "name": "Grün, Haus Nr. 10",
+        "lat": 49.85162934,
+        "lon": 12.36572053,
+        "zone": 91
+    },
+    "668": {
+        "name": "Grün, Haus Nr. 5",
+        "lat": 49.84940195,
+        "lon": 12.37080321,
+        "zone": 91
+    },
+    "669": {
+        "name": "Ödwaldhausen",
+        "lat": 49.82418738,
+        "lon": 12.39600129,
+        "zone": 91
+    },
+    "670": {
+        "name": "Tirschenreuth",
+        "lat": 49.84,
+        "lon": 12.38,
+        "zone": 91
+    },
+    "671": {
+        "name": "Tännersreuth, Abzw.",
+        "lat": 49.83357454,
+        "lon": 12.39437526,
+        "zone": 91
+    },
+    "672": {
+        "name": "Tännersreuth, Ort",
+        "lat": 49.83763717,
+        "lon": 12.40301992,
+        "zone": 91
+    },
+    "673": {
+        "name": "Wendern",
+        "lat": 49.83036789,
+        "lon": 12.40850362,
+        "zone": 91
+    },
+    "674": {
+        "name": "Wendern, Abzw.",
+        "lat": 49.82820679,
+        "lon": 12.40261367,
+        "zone": 91
+    },
+    "675": {
+        "name": "Wendernmühle, Abzw.",
+        "lat": 49.81882327,
+        "lon": 12.40902458,
+        "zone": 91
+    },
+    "676": {
+        "name": "Schwarzenbach Ahornweg/Lärchenweg",
+        "lat": 49.84231018445857,
+        "lon": 12.377996400663768,
+        "zone": 91
+    },
+    "677": {
+        "name": "Schwarzenbach Liebensteiner Str./Tannenweg",
+        "lat": 49.83864568701896,
+        "lon": 12.377973148479468,
+        "zone": 91
+    },
+    "678": {
+        "name": "Schwarzenbach, Fürstenhof",
+        "lat": 49.8287842,
+        "lon": 12.3816582,
+        "zone": 91
+    },
+    "679": {
+        "name": "Wendern Dorfhäusl",
+        "lat": 49.829722896284814,
+        "lon": 12.412698973016363,
+        "zone": 91
+    },
+    "680": {
+        "name": "Ahornberg, Abzw.",
+        "lat": 49.84725397,
+        "lon": 12.45424579,
+        "zone": 92
+    },
+    "681": {
+        "name": "Ahornberg, Haus Nr. 17",
+        "lat": 49.8524614,
+        "lon": 12.43546169,
+        "zone": 92
+    },
+    "682": {
+        "name": "Ahornberg, Haus Nr. 8",
+        "lat": 49.85130945,
+        "lon": 12.44685573,
+        "zone": 92
+    },
+    "683": {
+        "name": "Beierfeld",
+        "lat": 49.83152272,
+        "lon": 12.45065517,
+        "zone": 92
+    },
+    "684": {
+        "name": "Ellenfeld",
+        "lat": 49.83928821,
+        "lon": 12.42511362,
+        "zone": 92
+    },
+    "685": {
+        "name": "Hermannsreuth, Gasthof Wettinger",
+        "lat": 49.83185485,
+        "lon": 12.45778532,
+        "zone": 92
+    },
+    "686": {
+        "name": "Hermannsreuth, Ort",
+        "lat": 49.83217207,
+        "lon": 12.4709132,
+        "zone": 92
+    },
+    "687": {
+        "name": "Hermannsreuth, Siedlung",
+        "lat": 49.83112912,
+        "lon": 12.45548708,
+        "zone": 92
+    },
+    "688": {
+        "name": "Brand, Ort",
+        "lat": 49.95851938,
+        "lon": 11.90670598,
+        "zone": 94
+    },
+    "689": {
+        "name": "Fuhrmannsreuth",
+        "lat": 49.96092977,
+        "lon": 11.92058559,
+        "zone": 94
+    },
+    "690": {
+        "name": "Grünberg",
+        "lat": 49.94972506,
+        "lon": 11.90309504,
+        "zone": 94
+    },
+    "691": {
+        "name": "Neubrand",
+        "lat": 49.96599584,
+        "lon": 11.90680358,
+        "zone": 94
+    },
+    "692": {
+        "name": "Oberölbühl",
+        "lat": 49.97028522,
+        "lon": 11.90797866,
+        "zone": 94
+    },
+    "693": {
+        "name": "Brand, Ebnather Str./Friedhofsweg",
+        "lat": 49.959331,
+        "lon": 11.9115306,
+        "zone": 94
+    },
+    "694": {
+        "name": "Rosenbühl bei Konnersreuth",
+        "lat": 49.991055730977,
+        "lon": 12.233261158791,
+        "zone": 20
+    },
+    "696": {
+        "name": "Großensterz, Ortsmitte",
+        "lat": 49.930393071009,
+        "lon": 12.254641215939,
+        "zone": 39
+    },
+    "697": {
+        "name": "Windischeschenbach, Stadtplatz",
+        "lat": 49.8030835,
+        "lon": 12.152626,
+        "zone": 96
+    },
+    "699": {
+        "name": "Schwarzenbach bei Tirschenreuth ",
+        "lat": 49.839727429851,
+        "lon": 12.380935655959,
+        "zone": 91
+    },
+    "700": {
+        "name": "Erbendorf, Schloßstr.",
+        "lat": 49.836792616809,
+        "lon": 12.034915171381,
+        "zone": 3
+    },
+    "701": {
+        "name": "Erbendorf, Mainauweg",
+        "lat": 49.843134711794,
+        "lon": 12.037671518016,
+        "zone": 3
+    },
+    "702": {
+        "name": "Erbendorf, Bergwerk",
+        "lat": 49.844164065424,
+        "lon": 12.040236721609,
+        "zone": 3
+    },
+    "703": {
+        "name": "Erbendorf, Stadtbad",
+        "lat": 49.836010046118,
+        "lon": 12.044466724699,
+        "zone": 3
+    },
+    "704": {
+        "name": "Erbendorf, Naabhöhe",
+        "lat": 49.843764050157,
+        "lon": 12.052007889276,
+        "zone": 3
+    },
+    "705": {
+        "name": "Erbendorf, Kinderspielplatz",
+        "lat": 49.843811182435,
+        "lon": 12.053854579167,
+        "zone": 3
+    },
+    "706": {
+        "name": "Erbendorf, Forststr.",
+        "lat": 49.845017071493,
+        "lon": 12.056729168623,
+        "zone": 3
+    },
+    "707": {
+        "name": "Erbendorf, Thanner Str.",
+        "lat": 49.846099481629,
+        "lon": 12.053327044146,
+        "zone": 3
+    },
+    "708": {
+        "name": "Erbendorf, Naabbergstr.",
+        "lat": 49.84612297314,
+        "lon": 12.049970355125,
+        "zone": 3
+    },
+    "709": {
+        "name": "Erbendorf, Naabbrücke Nord",
+        "lat": 49.844749351593,
+        "lon": 12.049565544523,
+        "zone": 3
+    },
+    "710": {
+        "name": "Erbendorf, Ringstr.",
+        "lat": 49.84086072433,
+        "lon": 12.049401818417,
+        "zone": 3
+    },
+    "711": {
+        "name": "Erbendorf, Mühlgasse",
+        "lat": 49.838113176252,
+        "lon": 12.052285461095,
+        "zone": 3
+    },
+    "712": {
+        "name": "Erbendorf, Kutzer",
+        "lat": 49.836389217794,
+        "lon": 12.052731418382,
+        "zone": 3
+    },
+    "713": {
+        "name": "Erbendorf, Hauxdorfer Weg",
+        "lat": 49.833717936191,
+        "lon": 12.058744462867,
+        "zone": 3
+    },
+    "714": {
+        "name": "Erbendorf, Buswendeplatz Schule",
+        "lat": 49.838289617027,
+        "lon": 12.043379636321,
+        "zone": 3
+    },
+    "715": {
+        "name": "Erbendorf, Josef-Höser-Str.",
+        "lat": 49.83781904267,
+        "lon": 12.039295039302,
+        "zone": 3
+    },
+    "716": {
+        "name": "Erbendorf, Kriegerdenkmal Altstadt",
+        "lat": 49.839895855971,
+        "lon": 12.041450999498,
+        "zone": 3
+    },
+    "717": {
+        "name": "Erbendorf, Kinderkrippe",
+        "lat": 49.839701688936,
+        "lon": 12.045399131685,
+        "zone": 3
+    },
+    "718": {
+        "name": "Schadersberg",
+        "lat": 49.922133940424,
+        "lon": 11.855717002157,
+        "zone": 11
+    },
+    "719": {
+        "name": "Immenreuth, Poppenberg",
+        "lat": 49.936624802248,
+        "lon": 11.819907425609,
+        "zone": 11
+    },
+    "720": {
+        "name": "Immenreuth, Zweifelau",
+        "lat": 49.914383632667,
+        "lon": 11.869097213942,
+        "zone": 12
+    },
+    "721": {
+        "name": "Immenreuth, Gabellohe",
+        "lat": 49.901876617882,
+        "lon": 11.849176321106,
+        "zone": 12
+    },
+    "722": {
+        "name": "Immenreuth, Friedhof / Seinäcker",
+        "lat": 49.906043135157,
+        "lon": 11.861800694503,
+        "zone": 12
+    },
+    "723": {
+        "name": "Immenreuth, SOS Kinderdorf",
+        "lat": 49.909345488487,
+        "lon": 11.86089465107,
+        "zone": 12
+    },
+    "724": {
+        "name": "Kemnath, Norma",
+        "lat": 49.867657102492,
+        "lon": 11.882399785038,
+        "zone": 17
+    },
+    "725": {
+        "name": "Erdenweis",
+        "lat": 49.893013963282,
+        "lon": 11.950470667733,
+        "zone": 24
+    },
+    "726": {
+        "name": "Oberwappenöst",
+        "lat": 49.909211076482,
+        "lon": 11.934940489293,
+        "zone": 24
+    },
+    "727": {
+        "name": "Pleußen, Im Dorf",
+        "lat": 49.984151873451,
+        "lon": 12.265270090478,
+        "zone": 40
+    },
+    "728": {
+        "name": "Steinmühle, St. Josef Kirche",
+        "lat": 49.974807525849,
+        "lon": 12.272390054116,
+        "zone": 40
+    },
+    "729": {
+        "name": "Mitterteich, Parkplatz Mittelschule",
+        "lat": 49.955563267057,
+        "lon": 12.245503335181,
+        "zone": 39
+    },
+    "730": {
+        "name": "Mitterteich, Großbüchlberger Str. Abzw. Fritz-Seebach-Str.",
+        "lat": 49.952281349024,
+        "lon": 12.238768570465,
+        "zone": 39
+    },
+    "731": {
+        "name": "Mitterteich, Marktredwitzer Str., Blumen Buchka",
+        "lat": 49.949267137242,
+        "lon": 12.235763766069,
+        "zone": 39
+    },
+    "732": {
+        "name": "Mitterteich, Marktredwitzer Str., Elektro Leipold",
+        "lat": 49.948359295499,
+        "lon": 12.231156438316,
+        "zone": 39
+    },
+    "733": {
+        "name": "Mitterteich, Robert-Lindig-Platz",
+        "lat": 49.945221540428,
+        "lon": 12.242708954461,
+        "zone": 39
+    },
+    "734": {
+        "name": "Mitterteich, Neue Siedlung Abzw. Großensterz",
+        "lat": 49.944102919698,
+        "lon": 12.246120588399,
+        "zone": 39
+    },
+    "735": {
+        "name": "Mitterteich, Tirschenreuther Str. Abzw. Glasmacherring",
+        "lat": 49.944767603046,
+        "lon": 12.253132603124,
+        "zone": 39
+    },
+    "736": {
+        "name": "MItterteich, Autohof",
+        "lat": 49.937436645261,
+        "lon": 12.228186133987,
+        "zone": 39
+    },
+    "737": {
+        "name": "Mitterteich, Carl-Zeiss-Str., Aldi",
+        "lat": 49.938830644866,
+        "lon": 12.232185366689,
+        "zone": 39
+    },
+    "738": {
+        "name": "Mitterteich, Egelhüll / Bienapfel",
+        "lat": 49.95072392676,
+        "lon": 12.251535639002,
+        "zone": 39
+    },
+    "739": {
+        "name": "Mitterteich, Kreuzung Mühlenstr.",
+        "lat": 49.948540610233,
+        "lon": 12.251936988783,
+        "zone": 39
+    },
+    "740": {
+        "name": "Mitterteich, Museum",
+        "lat": 49.946810316929,
+        "lon": 12.249729783588,
+        "zone": 39
+    },
+    "741": {
+        "name": "Mitterteich, Vorstädt. Kleinsiedlung",
+        "lat": 49.944111814407,
+        "lon": 12.247928510499,
+        "zone": 39
+    },
+    "742": {
+        "name": "Mitterteich, Wiesenst.",
+        "lat": 49.944619518833,
+        "lon": 12.240041691382,
+        "zone": 39
+    },
+    "743": {
+        "name": "Mitterteich, ATS",
+        "lat": 49.938418545802,
+        "lon": 12.250771795386,
+        "zone": 39
+    },
+    "744": {
+        "name": "Mitterteich, Erich-Schott-Str.",
+        "lat": 49.946883990934,
+        "lon": 12.239574172829,
+        "zone": 39
+    },
+    "745": {
+        "name": "Mitterteich, Rotkreuzstr.",
+        "lat": 49.943849247694,
+        "lon": 12.237334072271,
+        "zone": 39
+    },
+    "746": {
+        "name": "Mitterteich, Josef-Seliger-Str.",
+        "lat": 49.947063774248,
+        "lon": 12.236730378865,
+        "zone": 39
+    },
+    "747": {
+        "name": "Mitterteich, Martin-Zehender-Str.",
+        "lat": 49.948890979287,
+        "lon": 12.243461407406,
+        "zone": 39
+    },
+    "748": {
+        "name": "Mitterteich, Johannisplatz",
+        "lat": 49.950426966713,
+        "lon": 12.246275871832,
+        "zone": 39
+    },
+    "749": {
+        "name": "Mitterteich, Buttenhoferstr.",
+        "lat": 49.95541888721,
+        "lon": 12.241636191979,
+        "zone": 39
+    },
+    "750": {
+        "name": "Mitterteich, Kohllohstr. Abzw. Kurt Schumacher Str.",
+        "lat": 49.955919651598,
+        "lon": 12.238665922216,
+        "zone": 39
+    },
+    "751": {
+        "name": "Mitterteich, AWO Dennerleinplatz",
+        "lat": 49.9531677967,
+        "lon": 12.235467097594,
+        "zone": 39
+    },
+    "752": {
+        "name": "Mitterteich, Goethestr.",
+        "lat": 49.952712319061,
+        "lon": 12.233274600419,
+        "zone": 39
+    },
+    "753": {
+        "name": "Mitterteich, Gartenstr.",
+        "lat": 49.950846543545,
+        "lon": 12.236911799237,
+        "zone": 39
+    },
+    "754": {
+        "name": "Mitterteich, Zanklgartenstr.",
+        "lat": 49.951971362134,
+        "lon": 12.242109920306,
+        "zone": 39
+    },
+    "755": {
+        "name": "Mitterteich, Bahnhofstr.",
+        "lat": 49.94911766939,
+        "lon": 12.241713334761,
+        "zone": 39
+    },
+    "756": {
+        "name": "Mitterteich, Erbstr.",
+        "lat": 49.949371364608,
+        "lon": 12.239580849708,
+        "zone": 39
+    },
+    "757": {
+        "name": "Mitterteich, Kohllohstr. Abzw. Großbuchlberger Str.",
+        "lat": 49.95649952382,
+        "lon": 12.233648525236,
+        "zone": 39
+    },
+    "758": {
+        "name": "Großbüchlberg, Kapelle",
+        "lat": 49.971850536522,
+        "lon": 12.220570851399,
+        "zone": 38
+    },
+    "759": {
+        "name": "Mitterteich, Gulg",
+        "lat": 49.971917109432,
+        "lon": 12.252197264107,
+        "zone": 40
+    },
+    "760": {
+        "name": "Pleußen, Rainstaude",
+        "lat": 49.981160351564,
+        "lon": 12.268990237448,
+        "zone": 40
+    },
+    "761": {
+        "name": "Forkatshof, Ortsmitte",
+        "lat": 49.974354128757,
+        "lon": 12.285057895768,
+        "zone": 32
+    },
+    "762": {
+        "name": "Terschnitz, Ortsmitte",
+        "lat": 49.970508884331,
+        "lon": 12.270824031453,
+        "zone": 32
+    },
+    "763": {
+        "name": "Hungenberg, Ortsmitte",
+        "lat": 49.952014130764,
+        "lon": 12.271898283411,
+        "zone": 33
+    },
+    "764": {
+        "name": "Themenreuth, ehem. Backhaus Ockl",
+        "lat": 49.93300905818,
+        "lon": 12.281457447391,
+        "zone": 31
+    },
+    "765": {
+        "name": "Königshütte, Neumühle",
+        "lat": 49.967927334231,
+        "lon": 12.280962648014,
+        "zone": 32
+    },
+    "766": {
+        "name": "Königshütte, Neuhof",
+        "lat": 49.964602606918,
+        "lon": 12.288552102787,
+        "zone": 32
+    },
+    "767": {
+        "name": "Leonberg, Abzw. TIR40",
+        "lat": 49.948049428714,
+        "lon": 12.285920974807,
+        "zone": 33
+    },
+    "768": {
+        "name": "Dobrigau, Dorfhaus",
+        "lat": 49.936214691042,
+        "lon": 12.289261626359,
+        "zone": 31
+    },
+    "769": {
+        "name": "Kriegermühle",
+        "lat": 49.957504499372,
+        "lon": 12.260481465588,
+        "zone": 33
+    },
+    "770": {
+        "name": "Altenhammer, b. Leonberg",
+        "lat": 49.974521256078,
+        "lon": 12.295430514627,
+        "zone": 32
+    },
+    "771": {
+        "name": "Pfaffenreuth, TIR22",
+        "lat": 49.969878205598,
+        "lon": 12.325182492078,
+        "zone": 33
+    },
+    "772": {
+        "name": "Leonberger Mühle",
+        "lat": 49.946617285379,
+        "lon": 12.275818870621,
+        "zone": 33
+    },
+    "773": {
+        "name": "Amesmühle",
+        "lat": 49.943801904352,
+        "lon": 12.270954833156,
+        "zone": 33
+    },
+    "774": {
+        "name": "Kornmühle",
+        "lat": 49.954675258636,
+        "lon": 12.351348982587,
+        "zone": 33
+    },
+    "775": {
+        "name": "Großenseeser Mühle",
+        "lat": 49.928781259542,
+        "lon": 12.303020711311,
+        "zone": 31
+    },
+    "776": {
+        "name": "Rennermühle",
+        "lat": 49.976467178662,
+        "lon": 12.436077966496,
+        "zone": 42
+    },
+    "777": {
+        "name": "Neusorg, Bauhof",
+        "lat": 49.932832959016,
+        "lon": 11.968340720792,
+        "zone": 45
+    },
+    "778": {
+        "name": "Pechbrunn, Mitterteicher Str.",
+        "lat": 49.96898207782,
+        "lon": 12.16795712136,
+        "zone": 47
+    },
+    "779": {
+        "name": "Pechbrunn, Quellenweg",
+        "lat": 49.972129290655,
+        "lon": 12.153495850247,
+        "zone": 47
+    },
+    "780": {
+        "name": "Fünfeichen",
+        "lat": 49.838621309219,
+        "lon": 12.138305358333,
+        "zone": 59
+    },
+    "781": {
+        "name": "Waldershof, Ringstr.",
+        "lat": 49.980237112777,
+        "lon": 12.057847096821,
+        "zone": 72
+    },
+    "782": {
+        "name": "Waldershof, Kirchensteig",
+        "lat": 49.984226289677,
+        "lon": 12.073618091458,
+        "zone": 72
+    },
+    "783": {
+        "name": "Waldershof, Dr. Zimmer Str.",
+        "lat": 49.983711898896,
+        "lon": 12.063143214771,
+        "zone": 72
+    },
+    "784": {
+        "name": "Waldsassen, Bayerlandstr. / Flurstr.",
+        "lat": 49.994151071178,
+        "lon": 12.316694021931,
+        "zone": 78
+    },
+    "785": {
+        "name": "Waldsassen, Egnermühlweg / Martin-Luther-Str.",
+        "lat": 49.998429269227,
+        "lon": 12.312887243346,
+        "zone": 78
+    },
+    "786": {
+        "name": "Waldsassen, Am Wirtsberg / Altenhammerweg",
+        "lat": 49.993980406011,
+        "lon": 12.313517114642,
+        "zone": 78
+    },
+    "787": {
+        "name": "Waldsassen, Am Hamannsgarten",
+        "lat": 49.999441338854,
+        "lon": 12.312832506017,
+        "zone": 78
+    },
+    "788": {
+        "name": "Waldsassen, In der Maierzelch",
+        "lat": 50.001441936829,
+        "lon": 12.315434260817,
+        "zone": 78
+    },
+    "789": {
+        "name": "Waldsassen, Sandstr. ",
+        "lat": 50.001412618059,
+        "lon": 12.319058358583,
+        "zone": 78
+    },
+    "790": {
+        "name": "Waldsassen, Mammersreuther Str.",
+        "lat": 50.003083581507,
+        "lon": 12.316584399681,
+        "zone": 78
+    },
+    "791": {
+        "name": "Waldsassen, Festplatz / Karolinenstr.",
+        "lat": 50.000871271494,
+        "lon": 12.310212474376,
+        "zone": 78
+    },
+    "792": {
+        "name": "Waldsassen, Lämmerstr. / Grundschule",
+        "lat": 50.00046524364,
+        "lon": 12.303174093519,
+        "zone": 78
+    },
+    "793": {
+        "name": "Waldsassen, Goethestr. / Mittelschule",
+        "lat": 49.998293933441,
+        "lon": 12.305501964753,
+        "zone": 78
+    },
+    "794": {
+        "name": "Waldsassen, Bahnhofstr.",
+        "lat": 50.001383113896,
+        "lon": 12.300453723736,
+        "zone": 78
+    },
+    "795": {
+        "name": "Waldsassen, Raiffeisenstr.",
+        "lat": 49.995692925518,
+        "lon": 12.294100041642,
+        "zone": 78
+    },
+    "796": {
+        "name": "Waldsassen, Kondrauer Quellenweg",
+        "lat": 49.998105628197,
+        "lon": 12.294793748898,
+        "zone": 78
+    },
+    "797": {
+        "name": "Waldsassen, Wiesenstr.",
+        "lat": 50.001883362152,
+        "lon": 12.294519864433,
+        "zone": 78
+    },
+    "798": {
+        "name": "Waldsassen, Konnerseuther Str. Gründerzentrum",
+        "lat": 50.0044309961,
+        "lon": 12.293634571495,
+        "zone": 78
+    },
+    "799": {
+        "name": "Waldsassen, Otto Freundl / Listsr.",
+        "lat": 50.004778169944,
+        "lon": 12.302443852173,
+        "zone": 78
+    },
+    "800": {
+        "name": "Waldsassen, Schützenstr. / Lamberts",
+        "lat": 50.00823182591,
+        "lon": 12.303393263964,
+        "zone": 78
+    },
+    "801": {
+        "name": "Waldsassen, Stationsweg / Brauerei",
+        "lat": 50.013279341738,
+        "lon": 12.303521160593,
+        "zone": 78
+    },
+    "802": {
+        "name": "Waldsassen, Schützenstr. / ASV Sportplatz",
+        "lat": 50.01353227702,
+        "lon": 12.294912499387,
+        "zone": 78
+    },
+    "803": {
+        "name": "Waldsassen, Gebr.-Geisl-Str. / Steinweg",
+        "lat": 50.009484864958,
+        "lon": 12.297934123248,
+        "zone": 78
+    },
+    "804": {
+        "name": "Waldsassen, Pater-Mauritius-Str.",
+        "lat": 50.008284782972,
+        "lon": 12.30069106318,
+        "zone": 78
+    },
+    "805": {
+        "name": "Waldsassen, Elsa-Brändström-Str.",
+        "lat": 50.010614407407,
+        "lon": 12.302133344898,
+        "zone": 78
+    },
+    "806": {
+        "name": "Waldsassen, Egerer Str. / Stadthalle",
+        "lat": 50.00909662705,
+        "lon": 12.311545264667,
+        "zone": 78
+    },
+    "807": {
+        "name": "Pechtnersreuth, Weiße Marter",
+        "lat": 50.043453580942,
+        "lon": 12.286790558533,
+        "zone": 75
+    },
+    "808": {
+        "name": "Mammersreuth, Sammelhof",
+        "lat": 50.013315889835,
+        "lon": 12.347551353346,
+        "zone": 76
+    },
+    "809": {
+        "name": "Forstkapelle Wernersreuther Wald",
+        "lat": 49.984814497205,
+        "lon": 12.354914725907,
+        "zone": 78
+    },
+    "810": {
+        "name": "Kondrau, Rothe Lohe",
+        "lat": 49.988395257349,
+        "lon": 12.287162091968,
+        "zone": 77
+    },
+    "811": {
+        "name": "Kondrau, Abzw. Netzstahl",
+        "lat": 49.992002995593,
+        "lon": 12.279950269958,
+        "zone": 77
+    },
+    "812": {
+        "name": "Waldsassen, Heinrich Plötz Str.",
+        "lat": 49.996081284657,
+        "lon": 12.315069002428,
+        "zone": 78
+    },
+    "813": {
+        "name": "Marktredwitz, Pendlerparkplatz",
+        "lat": 50.005355753503,
+        "lon": 12.107930176658,
+        "zone": 29
+    },
+    "814": {
+        "name": "Mitterteich, Tafel",
+        "lat": 49.93708,
+        "lon": 12.23178,
+        "zone": 39
+    },
+    "815": {
+        "name": "Lengenfeld bei Groschlattengrün",
+        "lat": 49.979930158807,
+        "lon": 12.116587400934,
+        "zone": 69
+    },
+    "816": {
+        "name": "Pechbrunn, Ecke Waldmeisterstr/Mitterteicher Str.",
+        "lat": 49.967116002816,
+        "lon": 12.170443599388,
+        "zone": 47
+    },
+    "818": {
+        "name": "Poppenberg Atemhaus",
+        "lat": 49.938253638595,
+        "lon": 11.818443399735,
+        "zone": 11
+    },
+    "819": {
+        "name": "Haid bei Tirschenreuth",
+        "lat": 49.826003676291,
+        "lon": 12.28704042997,
+        "zone": 60
+    },
+    "820": {
+        "name": "Naab Feuerwehrhaus",
+        "lat": 49.798573,
+        "lon": 12.429396,
+        "zone": 90
+    },
+    "821": {
+        "name": "Naab, 23",
+        "lat": 49.800332,
+        "lon": 12.426021,
+        "zone": 90
+    },
+    "822": {
+        "name": "Naab, Aussiedlerhof Schmid",
+        "lat": 49.793818,
+        "lon": 12.424468,
+        "zone": 90
+    },
+    "823": {
+        "name": "Hohenthan, Dorfplatz",
+        "lat": 49.800615,
+        "lon": 12.385503,
+        "zone": 89
+    },
+    "825": {
+        "name": "Hohenthan Kirchsteig/Urtlweg",
+        "lat": 49.798938,
+        "lon": 12.385289,
+        "zone": 89
+    },
+    "826": {
+        "name": "Urtl",
+        "lat": 49.796059,
+        "lon": 12.39093,
+        "zone": 89
+    },
+    "827": {
+        "name": "Hasenbühl",
+        "lat": 49.797574,
+        "lon": 12.371108,
+        "zone": 89
+    },
+    "828": {
+        "name": "Klauberfeld",
+        "lat": 49.805028,
+        "lon": 12.367118,
+        "zone": 89
+    },
+    "829": {
+        "name": "Bärnau, Badstrasse/Griesbacher",
+        "lat": 49.813312,
+        "lon": 12.437146,
+        "zone": 90
+    },
+    "830": {
+        "name": "Bärnau, Am Stadtbrunnen 17",
+        "lat": 49.809202,
+        "lon": 12.442752,
+        "zone": 90
+    },
+    "832": {
+        "name": "Plößberg, Bergstrasse 2 ",
+        "lat": 49.78036,
+        "lon": 12.30751,
+        "zone": 51
+    },
+    "833": {
+        "name": "Tirschenreuth, EDEKA",
+        "lat": 49.882972810439,
+        "lon": 12.327610820308,
+        "zone": 67
+    },
+    "834": {
+        "name": "Bärnau, Ärztehaus",
+        "lat": 49.811196,
+        "lon": 12.438191,
+        "zone": 90
+    },
+    "836": {
+        "name": "Pechbrunn, Badstr. Abzw. Hauptstr.",
+        "lat": 49.972345,
+        "lon": 12.164687,
+        "zone": 47
+    },
+    "837": {
+        "name": "Höflas b. Konnersreuth",
+        "lat": 50.022478,
+        "lon": 12.216801,
+        "zone": 20
+    },
+    "838": {
+        "name": "Windischeschenbach, Bahnhof",
+        "lat": 49.79473183734,
+        "lon": 12.164962737434,
+        "zone": 96
+    },
+    "839": {
+        "name": "Tirschenreuth, Lidl",
+        "lat": 49.884052172816,
+        "lon": 12.324862728836,
+        "zone": 67
+    },
+    "840": {
+        "name": "Wiesau, Kettelerstr.",
+        "lat": 49.915294637242,
+        "lon": 12.186780673611,
+        "zone": 79
+    },
+    "841": {
+        "name": "Fuchsmühl West",
+        "lat": 49.919046222371,
+        "lon": 12.138430883432,
+        "zone": 9
+    },
+    "842": {
+        "name": "Frankenreuth (Kr TIR) Ort",
+        "lat": 49.936295661548,
+        "lon": 11.896337568756,
+        "zone": 25
+    },
+    "843": {
+        "name": "Frankenreuth Abzw., Kulmain",
+        "lat": 49.937197358052,
+        "lon": 11.900017559525,
+        "zone": 25
+    }
+}
